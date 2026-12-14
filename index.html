@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOLDEN CASESNEL</title>
+<meta name="claude:search" content="Homepage skeleton for an esoteric practitioner's website in a dark editorial luxury style. Visitors read about tarot readings, rituals, charged objects, ability diagnostics and destiny-matrix numerology, then book a consultation through a form. Charcoal background, antique-gold serif headlines, asymmetric magazine-like layout with photo placeholders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Design tokens: dark editorial luxury */
+:root{color-scheme:dark;--bg:#121110;--bg2:#1a1917;--gold:#b39260;--gold-l:#d6bf8f;--text:#a39d92;--line:rgba(179,146,96,.25);--plum:#2b2135;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter Tight',system-ui,sans-serif;--pad:clamp(20px,5.5vw,80px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:300 16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:300;color:var(--gold);text-transform:uppercase;line-height:.92;margin:0;letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:var(--pad)}
+.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.ph{position:relative;background:radial-gradient(circle at var(--x,35%) var(--y,60%),rgba(214,191,143,.38),rgba(120,80,40,.12) 22%,transparent 48%),radial-gradient(circle at 80% 20%,rgba(43,33,53,.7),transparent 55%),linear-gradient(160deg,#211d19,#0c0b0a);overflow:hidden}
+.ph span{position:absolute;left:14px;bottom:12px;font-size:13px;color:rgba(214,191,143,.6)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.82) contrast(1.04) brightness(.92)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- 00 HEADER -->
+<style>
+.header{position:sticky;top:0;z-index:20;background:rgba(18,17,16,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.logo{font-family:var(--serif);font-size:20px;letter-spacing:.14em;color:var(--gold);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:32px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.nav a{text-decoration:none;transition:color .3s}.nav a:hover{color:var(--gold-l)}
+.lang{display:flex;gap:12px;font-size:13px}
+.lang button{background:none;border:0;color:var(--text);font:inherit;cursor:pointer;padding:4px}
+.lang button[aria-pressed=true]{color:var(--gold)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger i{display:block;height:1px;background:var(--gold);margin:6px 10px}
+.menu{position:fixed;inset:68px 0 0;background:var(--bg);padding:40px var(--pad);display:none;flex-direction:column;gap:6px;z-index:19}
+.menu.open{display:flex}
+.menu a{font-family:var(--serif);font-size:44px;color:var(--gold);text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--line);padding:10px 0;line-height:1}
+.menu a small{font:300 13px var(--sans);color:var(--text);margin-right:16px;vertical-align:middle}
+@media(max-width:900px){.nav{display:none}.burger{display:block}}
+@media(max-width:520px){.header .wrap{gap:10px}.logo{white-space:normal;width:min-content;font-size:16px;line-height:1.05;letter-spacing:.16em}.lang{gap:2px;margin-left:auto}.lang button{padding:8px 6px}.burger{width:40px;margin-right:-8px}}
+</style>
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="logo">GOLDEN CASESNEL</a>
+    <nav class="nav">
+      <a href="#services">Послуги</a><a href="#objects">Предметика</a><a href="#about">Про мене</a><a href="#booking">Запис</a>
+    </nav>
+    <div class="lang">
+      <button aria-pressed="true" data-lang="uk">UA</button><button aria-pressed="false" data-lang="ru">RU</button><button aria-pressed="false" data-lang="en">EN</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<nav class="menu" id="menu">
+  <a href="#services"><small>I</small>Послуги</a>
+  <a href="#objects"><small>II</small>Предметика</a>
+  <a href="#about"><small>III</small>Про мене</a>
+  <a href="#booking"><small>IV</small>Запис</a>
+</nav>
+
+<!-- 01 HERO -->
+<style>
+.hero{position:relative;min-height:calc(100svh - 68px);display:flex;align-items:flex-end;padding-block:clamp(56px,8vw,120px);overflow:hidden}
+.hero-bg{position:absolute;inset:0;--x:66%;--y:50%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,11,10,.6) 0,rgba(12,11,10,.1) 55%,rgba(12,11,10,.25)),linear-gradient(0deg,var(--bg) 0,transparent 35%)}
+.hero-bg{background:#0c0b0a}
+.hero-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(46px,9.4vw,148px)}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){padding-left:18%}
+.hero h1 span:nth-child(3){padding-left:4%}
+.hero h1 span:nth-child(4){padding-left:38%}
+/* Headline reveal: each line rises out of a soft blur, one after another */
+@keyframes rise{from{opacity:0;transform:translateY(.25em);filter:blur(10px);letter-spacing:.06em}to{opacity:1;transform:none;filter:blur(0);letter-spacing:.01em}}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero h1 span{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span:nth-child(1){animation-delay:.3s}
+.hero h1 span:nth-child(2){animation-delay:.55s}
+.hero h1 span:nth-child(3){animation-delay:.8s}
+.hero h1 span:nth-child(4){animation-delay:1.05s}
+.hero-top p{animation:fade 1.2s ease both 1.7s}
+.hero-top .btn{animation:fade 1.2s ease both 1.95s}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.hero-top>div{max-width:380px;justify-self:end}
+.hero-top p{margin:0 0 12px;font-size:15px;color:#d2cbbd}
+.hero-top .btn{margin-top:20px}
+@media(min-width:1101px){
+  .hero-top{grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:40px;align-items:end}
+  .hero h1{font-size:min(7.6vw,132px)}
+}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:14px 28px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s;background:none;cursor:pointer;font-family:var(--sans)}
+.btn:hover{background:var(--gold);color:var(--bg)}
+@media(max-width:700px){.hero{min-height:88svh}.hero-top{gap:24px}.hero-top>div{justify-self:start}.hero h1 span:nth-child(4){padding-left:22%}.hero-bg{--x:60%;--y:30%}}
+</style>
+<section class="hero" id="top">
+  <div class="hero-bg"><video id="hero-video" autoplay muted loop playsinline preload="auto" poster="hero-poster-v2.jpg"><source src="hero-v2.mp4" type="video/mp4"></video></div>
+  <div class="wrap">
+    <div class="hero-top">
+      <h1><span>Бачити</span><span>знаки</span><span>відкривати</span><span>шляхи</span></h1>
+      <div>
+        <p>Ворожіння, ритуали та предмети сили — індивідуальна практика для тих, хто шукає відповіді й захист.</p>
+        <a href="#booking" class="btn">Записатися</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ABOUT -->
+<style>
+.about{padding-block:clamp(80px,12vw,180px)}
+.about .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.about-img{grid-column:1/5;aspect-ratio:3/4;--x:50%;--y:40%}
+.about-text{grid-column:6/12;padding-top:8%}
+.about blockquote{margin:24px 0 32px;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(28px,3.4vw,48px);line-height:1.15;color:var(--gold-l)}
+.about blockquote cite{display:block;margin-top:16px;font:400 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-style:normal}
+.about p{max-width:56ch;margin:0 0 16px}
+.facts{margin:36px 0 0;max-width:56ch}
+.facts div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding:12px 0}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);padding-top:2px}
+.facts dd{margin:0;color:#c9c2b4;font-size:15px}
+@media(max-width:800px){.about-img{grid-column:4/13}.about-text{grid-column:1/-1;padding-top:16px}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="ph about-img"><img src="img/about-hand-card.jpg" alt="Рука тримає карту з колоди" loading="lazy" style="object-position:50% 50%"></div>
+    <div class="about-text">
+      <div class="label">Про мене</div>
+      <blockquote>«Якщо дано — від цього не відмовишся, як би не хотілося жити звичайним життям.»<cite>Неля</cite></blockquote>
+      <p>Вітаю на моєму сайті. Мене звати Неля. Мій дар — родовий, переданий у спадок: я бачу те, що закладено в роду.</p>
+      <p>Шлях до магії почався із заперечення — ще підлітком я відмовлялася від своїх здібностей. Але дар не відпустив. Я прийшла в практику поступово, через матрицю долі та нумерологію, і з кожним навчанням ясновидіння та яснознання ставали сильнішими. Навчання не стільки давало нове, скільки підтверджувало те, що я вже знала.</p>
+      <dl class="facts">
+        <div><dt>Дар</dt><dd>Родовий, спадковий</dd></div>
+        <div><dt>Напрями</dt><dd>Ясновидіння, яснознання, нумерологія та метод «Матриця долі»</dd></div>
+        <div><dt>Наставники та провідники</dt><dd>Аделіна, Марель, Марія Тиха, Андрій Шелухін, Ася, Інна та ін.</dd></div>
+        <div><dt>Практика</dt><dd>Постійно розвиваю та поглиблюю</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 03 SERVICES -->
+<style>
+.services{padding-bottom:clamp(120px,16vw,260px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:clamp(48px,6vw,88px)}
+.sec-head h2{font-size:clamp(42px,7vw,104px)}
+.sec-head p{max-width:300px;margin:0;font-size:15px}
+.cards{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,6vw,96px);row-gap:clamp(64px,8vw,120px)}
+.card{width:86%}
+.card:nth-child(even){justify-self:end;width:78%;transform:translateY(180px)}
+.card:nth-child(even):last-child{margin-bottom:180px}
+.card .ph{aspect-ratio:3/4;transition:transform .8s}
+.card .ph-box{overflow:hidden}
+.card:hover .ph{transform:scale(1.03)}
+.card-head{display:flex;gap:20px;align-items:baseline;margin:24px 0 10px}
+.num{font-family:var(--serif);font-size:56px;color:var(--gold);line-height:1;min-width:1.4em}
+.card h3{font-size:clamp(30px,3vw,44px)}
+.card p{margin:0 0 16px;font-size:15px}
+.subs{list-style:none;margin:0 0 20px;padding:0}
+.subs li{border-top:1px solid var(--line);padding:11px 0;display:flex;justify-content:space-between;gap:12px;color:#c9c2b4;font-size:15px}
+.subs li:last-child{border-bottom:1px solid var(--line)}
+.subs li span{color:var(--gold);white-space:nowrap;flex:none;text-align:right}
+.subs li div{flex:1}
+.price-note{font-size:13px;opacity:.7;margin-top:10px}
+.subs li small{display:block;color:var(--text);font-size:13px;margin-top:3px;line-height:1.45}
+.subs li.sub{border:0;padding:18px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.subs li.sub+li{border-top:1px solid var(--line)}
+.subs li.extra{display:none}
+.card.open .subs li.extra{display:flex}
+.subs:has(+ .toggle) li:last-child{border-bottom:0}
+.toggle{display:flex;width:100%;justify-content:space-between;align-items:center;background:none;border:0;border-block:1px solid var(--line);color:var(--gold);font:400 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:12px 0;margin:-20px 0 20px;cursor:pointer}
+.toggle::after{content:"+";font-size:20px;line-height:1}
+.card.open .toggle::after{content:"−"}
+.toggle .t-less,.card.open .toggle .t-more{display:none}
+.card.open .toggle .t-less{display:inline}
+.card .more{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+@media(max-width:800px){
+  .cards{grid-template-columns:1fr}
+  .card,.card:nth-child(even){width:100%;transform:none}
+  .card:nth-child(even):last-child{margin-bottom:0}
+  .services{padding-bottom:100px}
+  .sec-head{flex-direction:column;align-items:start}
+}
+</style>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Послуги</h2>
+      <p>Чотири напрями практики. Кожна робота — індивідуальна, під ваш запит.<span class="price-note" style="display:block">Ціни «від» уточнюються після консультації.</span></p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ph-box"><div class="ph"><img src="img/service-divination.jpg" alt="Карти оракулу з фазами місяця" loading="lazy" style="object-position:45% 50%"></div></div>
+        <div class="card-head"><span class="num">I</span><h3>Ворожіння</h3></div>
+        <p>Таро, Оракул, Бісівська колода. Відповідь текстом або голосовим.</p>
+        <ul class="subs"><li class="sub">Формат: текст або голосове</li><li><div>Будь-яке одне питання (так/ні)</div><span>300 ₴</span></li><li><div>Одне питання з розгорнутою відповіддю + кілька (так/ні)</div><span>1 500 ₴</span></li><li><div>Консультація онлайн, 30 хв – 1 год<small>Будь-які питання з різних сфер вашого життя, рекомендації, діагностика</small></div><span>2 000 ₴</span></li><li><div>Особиста зустріч, 2 год</div><span>3 700 ₴</span></li><li><div>Карта дня<small>На що важливо звернути увагу</small></div><span>500 ₴</span></li><li><div>Діагностика здібностей<small>Визначення ваших природних схильностей і потенціалу</small></div><span>1 800 ₴</span></li><li class="extra"><div>Розклад на тиждень</div><span>2 100 ₴</span></li><li class="extra"><div>Гральні карти на найближчі події</div><span>2 800 ₴</span></li></ul>
+        <button class="toggle" type="button"><span class="t-more">Усі послуги</span><span class="t-less">Згорнути</span></button>
+        <a href="#booking" class="more" data-service="Ворожіння">Записатися</a>
+      </article>
+      <article class="card">
+        <div class="ph-box"><div class="ph"><img src="img/jewellery-cleansing.jpg" alt="Свічка, трави та чаша для ритуалу" loading="lazy" style="object-position:18% 50%"></div></div>
+        <div class="card-head"><span class="num">II</span><h3>Ритуали</h3></div>
+        <p>Чистки, відкриття шляхів, захист і замовляння — окремо або комплексом.</p>
+        <ul class="subs"><li><div>Чистки</div><span>від 4 500 ₴</span></li><li><div>Замовляння<small>На певний термін, допомога в одній темі чи питанні</small></div><span>від 2 500 ₴</span></li><li class="sub">Комплекси</li><li><div>Чистка + захист від негативу</div><span>від 6 000 ₴</span></li><li><div>Чистка + відкриття шляхів + захист</div><span>від 15 000 ₴</span></li><li><div>Чистка + наповнення грошового каналу</div><span>від 6 000 ₴</span></li></ul>
+        <a href="#booking" class="more" data-service="Ритуали">Записатися</a>
+      </article>
+      <article class="card">
+        <div class="ph-box"><div class="ph"><img src="img/zodiac-wheel.jpg" alt="Браслет з каменів на зодіакальному колі" loading="lazy" style="object-position:84% 50%"></div></div>
+        <div class="card-head"><span class="num">III</span><h3>Предметика</h3></div>
+        <p>Предмети сили під запит, з індивідуальним підбором.</p>
+        <ul class="subs"><li><div>Заговорена свічка під ваш запит<small>З супроводом: що і як вам потрібно зробити</small></div><span>від 2 000 ₴</span></li><li><div>Камені, каблучки, браслети<small>Індивідуальний підбір</small></div><span>за запитом</span></li><li><div>Чистка та захист ваших прикрас</div><span>за запитом</span></li><li><div>Відведення негативу на предмет</div><span>за запитом</span></li></ul>
+        <a href="#booking" class="more" data-service="Предметика під запит">Записатися</a>
+      </article>
+      <article class="card">
+        <div class="ph-box"><div class="ph"><img src="img/matrix-numbers.jpg" alt="Золоті вигнуті цифри на чорному шовку" loading="lazy" style="object-position:50% 45%"></div></div>
+        <div class="card-head"><span class="num">IV</span><h3>Матриця долі</h3></div>
+        <p>Фінанси, призначення, стосунки, родові програми — за датою народження.</p>
+        <ul class="subs"><li><div>Фінанси і особисте призначення<small>Матеріально-грошова карма, грошовий канал, що збільшує чи блокує потік, якості для кращого заробітку, сфери, де ви можете бути успішними</small></div><span>1 400 ₴</span></li><li><div>Повний розбір матриці<small>Зона комфорту, візитна картка особистості, кармічний хвіст, таланти, канали фінансів і відносин, основні родові програми</small></div><span>3 000 ₴</span></li><li><div>Матриця сумісності відносин<small>Кожна окремо: чоловік–жінка, мама–дитина, тато–дитина, друзі або інший запит</small></div><span>3 800 ₴</span></li><li><div>Енергії року<small>Основна енергія року, енергія «уроку» чи «перешкод», енергія «завершення»</small></div><span>2 000 ₴</span></li><li><div>Відносини і кармічний хвіст<small>Повне трактування каналу відносин і кармічного хвоста</small></div><span>1 500 ₴</span></li><li class="extra"><div>Призначення в житті окремо<small>Особисте (20–40 років), соціально-родове (40–60), духовне (з 60), планетарне</small></div><span>600 – 2 200 ₴</span></li><li class="extra"><div>Родові програми (чоловічі/жіночі) повністю</div><span>2 400 ₴</span></li><li class="sub extra">Додатково до повної матриці</li><li class="extra"><div>Код внутрішньої сили</div><span>600 ₴</span></li><li class="extra"><div>Зона талантів детально</div><span>600 ₴</span></li><li class="extra"><div>Ваш код сексуальності</div><span>600 ₴</span></li><li class="extra"><div>Якою ви були дитиною, якими будете батьками</div><span>600 ₴</span></li><li class="extra"><div>Вік заміжжя та народження дітей</div><span>1 000 ₴</span></li><li class="extra"><div>Глибокий розбір карми чоловічої/жіночої</div><span>3 400 ₴</span></li><li class="extra"><div>Хобі, бажання душі, страхи</div><span>500 ₴</span></li><li class="extra"><div>Фінансовий код<small>Для щоденного використання: код на сейф, пароль на картку, телефон чи гаманець</small></div><span>400 ₴</span></li></ul>
+        <button class="toggle" type="button"><span class="t-more">Усі послуги</span><span class="t-less">Згорнути</span></button>
+        <a href="#booking" class="more" data-service="Матриця долі">Записатися</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 06 MATRIX -->
+<style>
+.matrix{background:linear-gradient(180deg,var(--bg) 0,var(--plum) 18%,var(--plum) 82%,var(--bg));padding-block:clamp(90px,12vw,180px)}
+.matrix .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.matrix h2{font-size:clamp(42px,6.4vw,96px);margin:16px 0 28px}
+.matrix p{max-width:46ch;margin:0 0 28px}
+.matrix svg{width:100%;max-width:520px;justify-self:center}
+.matrix .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.3,1) var(--d)}
+.matrix.in .draw{stroke-dashoffset:0}
+.matrix .node{opacity:0;transform:scale(.5);transform-box:fill-box;transform-origin:center;transition:opacity .6s var(--d),transform .6s cubic-bezier(.3,1.4,.5,1) var(--d)}
+.matrix.in .node{opacity:1;transform:none}
+.matrix .sample{font-size:13px;opacity:.7;margin-top:12px;text-align:center}
+@media(max-width:800px){.matrix .wrap{grid-template-columns:1fr}}
+</style>
+<section class="matrix">
+  <div class="wrap">
+    <div>
+      <div class="label">IV · Нумерологія</div>
+      <h2>Матриця<br>долі</h2>
+      <p>22 енергії, закладені в даті вашого народження. Фінанси й призначення, енергії року, стосунки та сумісність — щоб краще зрозуміти себе й близьких.</p>
+      <a href="#booking" class="btn" data-service="Матриця долі">Розрахувати матрицю</a>
+    </div>
+    <figure style="margin:0">
+      <svg viewBox="0 0 400 400" fill="none" stroke="#b39260" stroke-width=".8" aria-label="Схема матриці долі" id="matrix-svg">
+        <path class="draw" pathLength="1" style="--d:0s" stroke-opacity=".3" d="M200 16V384"/>
+        <path class="draw" pathLength="1" style="--d:.1s" stroke-opacity=".3" d="M16 200H384"/>
+        <path class="draw" pathLength="1" style="--d:.3s" d="M70 70H330V330H70Z"/>
+        <path class="draw" pathLength="1" style="--d:.6s" d="M200 16L384 200L200 384L16 200Z"/>
+        <path class="draw" pathLength="1" style="--d:.9s" stroke-opacity=".35" d="M200 70A130 130 0 1 1 200 330A130 130 0 1 1 200 70"/>
+        <g id="nodes" font-family="Cormorant Garamond,serif" font-size="20" fill="#d6bf8f" text-anchor="middle"></g>
+      </svg>
+      <figcaption class="sample">Приклад схеми, цифри умовні</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 04 OBJECTS CAROUSEL -->
+<style>
+.objects{background:var(--bg2);padding-block:clamp(80px,10vw,150px)}
+.carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.carousel::-webkit-scrollbar{display:none}
+.carousel figure{margin:0;flex:0 0 calc((100% - 32px) / 3);scroll-snap-align:start}
+.carousel .ph{aspect-ratio:3/4}
+.carousel figcaption{font-size:13px;margin-top:10px;color:var(--text)}
+.carousel figcaption b{font-weight:400;color:var(--gold);margin-right:8px;font-family:var(--serif);font-size:16px}
+.car-nav{display:flex;align-items:center;gap:20px;margin-top:28px}
+.car-nav button{width:48px;height:48px;border:1px solid var(--line);background:none;color:var(--gold);font:300 20px/1 var(--sans);cursor:pointer;transition:border-color .3s,opacity .3s}
+.car-nav button:hover{border-color:var(--gold)}
+.car-nav button:disabled{opacity:.3;cursor:default;border-color:var(--line)}
+.car-count{font-family:var(--serif);color:var(--gold);font-size:18px;letter-spacing:.06em}
+.obj-note{display:flex;justify-content:space-between;gap:32px;margin-top:48px;border-top:1px solid var(--line);padding-top:24px}
+.obj-note p{max-width:520px;margin:0}
+@media(max-width:800px){
+  .carousel{gap:12px;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad)}
+  .carousel figure{flex:0 0 72%}
+  .obj-note{flex-direction:column}
+}
+</style>
+<section class="objects" id="objects">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Предмети<br>сили</h2>
+      <p>Кожен предмет підбирається індивідуально — під ваш запит і вашу енергію.</p>
+    </div>
+    <div class="carousel" id="obj-carousel">
+      <figure><div class="ph"><img src="img/charmed-candles.jpg" alt="Заговорені свічки з травами та кристалами" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>I</b>Заговорені свічки</figcaption></figure>
+      <figure><div class="ph"><img src="img/crystals.jpg" alt="Аметист, раухтопаз, турмалін і лабрадорит" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>II</b>Камені</figcaption></figure>
+      <figure><div class="ph"><img src="img/rings.jpg" alt="Каблучки з оніксом, місячним каменем і гранатом" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>III</b>Каблучки</figcaption></figure>
+      <figure><div class="ph"><img src="img/bracelet.jpg" alt="Браслет з тигрового ока, яшми та лави" loading="lazy" style="object-position:45% 50%"></div><figcaption><b>IV</b>Браслети</figcaption></figure>
+      <figure><div class="ph"><img src="img/jewellery-cleansing.jpg" alt="Чистка ланцюжка над чашею з сіллю" loading="lazy" style="object-position:50% 45%"></div><figcaption><b>V</b>Чистка та захист прикрас</figcaption></figure>
+      <figure><div class="ph"><img src="img/negativity-transfer.jpg" alt="Обсидіанова куля та амулет на долоні" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>VI</b>Відведення негативу на предмет</figcaption></figure>
+    </div>
+    <div class="car-nav">
+      <button type="button" id="car-prev" aria-label="Назад">←</button>
+      <button type="button" id="car-next" aria-label="Далі">→</button>
+      <span class="car-count" id="car-count">I / VI</span>
+    </div>
+    <div class="obj-note">
+      <p>Можна принести власну прикрасу — для чистки, захисту або як предмет, на який відводиться негатив.</p>
+      <a href="#booking" class="btn" data-service="Предметика під запит">Підібрати предмет</a>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PROCESS -->
+<style>
+.process{padding-block:clamp(80px,12vw,170px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;list-style:none;margin:0;padding:0}
+.steps li{border-top:1px solid var(--gold);padding-top:20px}
+.steps .num{font-size:44px;display:block;margin-bottom:20px}
+.steps h3{font-size:28px;margin-bottom:12px}
+.steps p{margin:0;font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;row-gap:48px}}
+.step-dots{display:none}
+@media(max-width:700px){
+  .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none}
+  .steps::-webkit-scrollbar{display:none}
+  .steps li{flex:0 0 80%;scroll-snap-align:start}
+  .steps .num{margin-bottom:12px}
+  .step-dots{display:flex;gap:4px;margin-top:24px}
+  .step-dots button{width:44px;height:44px;background:none;border:0;padding:0;cursor:pointer;display:grid;place-items:center}
+  .step-dots button::before{content:"";width:28px;height:1px;background:var(--line);transition:background .3s}
+  .step-dots button[aria-current=true]::before{background:var(--gold);height:2px}
+}
+</style>
+<section class="process">
+  <div class="wrap">
+    <div class="sec-head"><h2>Як проходить<br>робота</h2><p>Від першого повідомлення до результату — спокійно й конфіденційно.</p></div>
+    <ol class="steps">
+      <li><span class="num">I</span><h3>Заявка</h3><p>Ви залишаєте запит у формі або пишете в месенджер.</p></li>
+      <li><span class="num">II</span><h3>Знайомство</h3><p>Обговорюємо ситуацію та проводимо діагностику.</p></li>
+      <li><span class="num">III</span><h3>Робота</h3><p>Розклад, ритуал або підбір предмета — онлайн чи особисто.</p></li>
+      <li><span class="num">IV</span><h3>Супровід</h3><p>Рекомендації після роботи та зв'язок, якщо з'являться питання.</p></li>
+    </ol>
+    <div class="step-dots" id="step-dots"><button aria-label="I" aria-current="true"></button><button aria-label="II"></button><button aria-label="III"></button><button aria-label="IV"></button></div>
+  </div>
+</section>
+
+<!-- 07 BOOKING FORM -->
+<style>
+.booking{padding-block:clamp(90px,12vw,170px)}
+.booking .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,7vw,120px)}
+.booking h2{font-size:clamp(34px,4.4vw,64px);margin:16px 0 28px}
+@media(max-width:800px){.booking h2{font-size:min(10.5vw,64px)}}
+.booking .contacts{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;font-size:15px}
+.booking .contacts a{display:flex;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap;text-decoration:none;border-bottom:1px solid rgba(179,146,96,.12);transition:color .3s}
+.booking .contacts a span:last-child{color:var(--gold);overflow-wrap:anywhere}
+.booking .contacts a:hover span:last-child{color:var(--gold-l);text-decoration:underline}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label,.field legend{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.field input,.field select,.field textarea{background:transparent;border:0;border-bottom:1px solid var(--line);color:#e6dfd2;font:300 16px var(--sans);padding:10px 0;outline:none;border-radius:0;transition:border-color .3s}
+.field select option{background:var(--bg2)}
+.field input:focus,.field select:focus,.field textarea:focus{border-bottom-color:var(--gold)}
+.field textarea{resize:vertical;min-height:90px}
+fieldset.field{border:0;padding:0;margin:0}
+.radios{display:flex;gap:24px;padding-top:6px}
+.radios label{text-transform:none;letter-spacing:0;color:var(--text);font-size:15px;display:flex;gap:8px;align-items:center;cursor:pointer}
+input[type=radio],input[type=checkbox]{accent-color:var(--gold);width:16px;height:16px}
+.consent{display:flex;gap:10px;align-items:start;font-size:13px;grid-column:1/-1}
+.form .btn{grid-column:1/-1;justify-self:start}
+.done{grid-column:1/-1;color:var(--gold-l);font-family:var(--serif);font-size:24px;display:none}
+@media(max-width:800px){.booking .wrap,.form{grid-template-columns:1fr}}
+</style>
+<section class="booking" id="booking">
+  <div class="wrap">
+    <div>
+      <div class="label">Запис</div>
+      <h2>Запис на<br>консультацію</h2>
+      <p>Залиште заявку — я зв'яжуся з вами протягом доби, щоб узгодити час і формат.</p>
+      <div class="contacts">
+        <a href="https://t.me/goldennel" target="_blank" rel="noopener"><span>Telegram</span><span>@goldennel</span></a>
+        <a href="https://www.instagram.com/soul_time_see_your_key/" target="_blank" rel="noopener"><span>Instagram</span><span>@soul_time_see_your_key</span></a>
+      </div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="field"><label for="f-name">Ім'я</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="f-contact">Ваш Telegram, Instagram або телефон</label><input id="f-contact" name="contact" required></div>
+      <div class="field full"><label for="f-service">Послуга</label>
+        <select id="f-service" name="service">
+          <option value="">Оберіть послугу</option>
+          <optgroup label="I. Ворожіння"><option>Ворожіння</option><option>Одне питання (так/ні)</option><option>Розгорнута відповідь</option><option>Карта дня</option><option>Діагностика здібностей</option><option>Розклад на тиждень</option><option>Гральні карти</option><option>Консультація онлайн</option><option>Особиста зустріч</option></optgroup><optgroup label="II. Ритуали"><option>Ритуали</option><option>Чистка</option><option>Замовляння</option><option>Чистка + захист від негативу</option><option>Чистка + відкриття шляхів + захист</option><option>Чистка + грошовий канал</option></optgroup><optgroup label="III. Предметика"><option>Предметика під запит</option><option>Заговорена свічка</option><option>Камені / каблучки / браслети</option><option>Чистка / захист прикрас</option><option>Відведення негативу на предмет</option></optgroup><optgroup label="IV. Матриця долі"><option>Матриця долі</option><option>Фінанси і призначення</option><option>Відносини і кармічний хвіст</option><option>Енергії року</option><option>Повний розбір матриці</option><option>Родові програми</option><option>Матриця сумісності</option><option>Додаткові розбори</option></optgroup>
+        </select>
+      </div>
+      <fieldset class="field"><legend>Формат</legend>
+        <div class="radios"><label><input type="radio" name="format" value="online" checked>Онлайн</label><label><input type="radio" name="format" value="offline">Особисто</label></div>
+      </fieldset>
+      <div class="field"><label for="f-date">Бажана дата</label><input id="f-date" name="date" type="date"></div>
+      <div class="field full"><label for="f-msg">Коментар</label><textarea id="f-msg" name="message" placeholder="Коротко опишіть ваш запит"></textarea></div>
+      <label class="consent"><input type="checkbox" id="f-consent" required>Погоджуюсь на обробку персональних даних</label>
+      <button class="btn" type="submit">Надіслати заявку</button>
+      <p class="done" id="done">Дякую! Відкриваю Telegram — залишилося натиснути «Надіслати». Текст заявки вже скопійовано: якщо він не з'явився в чаті, просто вставте його.</p>
+    </form>
+  </div>
+</section>
+
+<!-- 07b BOOKING MODAL -->
+<style>
+.modal{width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--bg2);color:var(--text);border:1px solid var(--line);padding:0;margin:auto}
+.modal[open]{animation:fade .45s ease both}
+.modal::backdrop{background:rgba(8,7,6,.78);backdrop-filter:blur(6px)}
+.modal .m-inner{padding:clamp(28px,5vw,56px)}
+.modal h3{font-size:clamp(30px,4.4vw,54px);margin:12px 0 32px;padding-right:40px}
+.m-close{position:absolute;top:10px;right:10px;width:44px;height:44px;background:none;border:0;color:var(--gold);font:300 32px/1 var(--sans);cursor:pointer}
+.m-close:hover{color:var(--gold-l)}
+.modal .form{grid-template-columns:1fr 1fr}
+@media(max-width:600px){.modal .form{grid-template-columns:1fr}}
+html.modal-open{overflow:hidden}
+</style>
+<dialog class="modal" id="book-modal" aria-labelledby="m-title">
+  <button type="button" class="m-close" id="m-close" aria-label="Закрити">×</button>
+  <div class="m-inner">
+    <div class="label">Запис на консультацію</div>
+    <span id="m-general" hidden>Оберіть послугу</span>
+    <h3 id="m-title"></h3>
+    <form class="form" id="m-form" novalidate>
+      <div class="field"><label for="m-name">Ім'я</label><input id="m-name" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="m-contact">Ваш Telegram, Instagram або телефон</label><input id="m-contact" name="contact" required></div>
+      <div class="field full"><label for="m-service">Що саме вас цікавить</label><select id="m-service" name="service"></select></div>
+      <fieldset class="field"><legend>Формат</legend>
+        <div class="radios"><label><input type="radio" name="m-format" value="online" checked>Онлайн</label><label><input type="radio" name="m-format" value="offline">Особисто</label></div>
+      </fieldset>
+      <div class="field"><label for="m-date">Бажана дата</label><input id="m-date" name="date" type="date"></div>
+      <div class="field full"><label for="m-msg">Коментар</label><textarea id="m-msg" name="message" placeholder="Коротко опишіть ваш запит"></textarea></div>
+      <label class="consent"><input type="checkbox" id="m-consent" required>Погоджуюсь на обробку персональних даних</label>
+      <button class="btn" type="submit">Надіслати заявку</button>
+      <p class="done" id="m-done">Дякую! Відкриваю Telegram — залишилося натиснути «Надіслати». Текст заявки вже скопійовано: якщо він не з'явився в чаті, просто вставте його.</p>
+    </form>
+  </div>
+</dialog>
+
+<!-- 09 CARD OF THE DAY -->
+<style>
+/* toast that slides in from the right */
+.t-toast{position:fixed;right:20px;bottom:24px;z-index:30;width:min(360px,calc(100% - 24px));background:rgba(26,25,23,.97);border:1px solid var(--line);padding:18px 20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;box-shadow:0 24px 60px rgba(0,0,0,.55);transform:translateX(calc(100% + 40px));transition:transform .9s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.t-toast.show{transform:none;visibility:visible}
+.t-toast svg{width:52px;height:auto;display:block}
+.t-toast h4{font-family:var(--serif);font-weight:300;color:var(--gold);text-transform:uppercase;font-size:22px;line-height:1;margin:6px 0 12px}
+.t-toast .btn{padding:10px 18px}
+.t-toast .x{position:absolute;top:4px;right:4px;width:40px;height:40px;background:none;border:0;color:var(--gold);font:300 26px/1 var(--sans);cursor:pointer}
+@media(max-width:520px){.t-toast{right:12px;bottom:12px;width:min(290px,calc(100% - 24px));grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 14px}.t-toast svg{width:34px}.t-toast h4{font-size:17px;margin:3px 0 8px;padding-right:22px}.t-toast .btn{padding:8px 14px}.t-toast .x{width:36px;height:36px;font-size:22px}}
+/* reveal dialog */
+.tarot{width:min(1000px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:0;margin:auto;border:1px solid var(--line);color:var(--text);background:radial-gradient(circle at 30% 40%,rgba(179,146,96,.16),transparent 55%),radial-gradient(circle at 80% 90%,rgba(43,33,53,.8),transparent 60%),var(--bg)}
+.tarot::backdrop{background:rgba(8,7,6,.82);backdrop-filter:blur(6px)}
+.tarot[open]{animation:fade .5s ease both}
+.t-stage{--cw:min(230px,52vw);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,5vw,64px)}
+@media(max-width:760px){.t-stage{grid-template-columns:1fr;gap:12px}}
+.t-table{position:relative;height:calc(var(--cw) * 16 / 9 + 60px);display:grid;place-items:center;perspective:1400px}
+.t-deck,.t-card{grid-area:1/1;width:var(--cw);aspect-ratio:9/16}
+.t-deck{position:relative;transition:opacity .8s,transform .8s}
+.t-deck .b{position:absolute;inset:0;transform:translate(calc(var(--i) * -3px),calc(var(--i) * 3px))}
+.t-back svg,.t-deck svg{width:100%;height:100%;display:block}
+.t-card{position:relative;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.3,.7,.2,1)}
+.t-card .side{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.t-card .face{transform:rotateY(180deg);background:radial-gradient(circle at 50% 42%,rgba(214,191,143,.22),transparent 55%),linear-gradient(170deg,#1f1a22,#0e0c0b);border:1px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 12px;text-align:center}
+.t-card .face::before{content:"";position:absolute;inset:7px;border:1px solid rgba(179,146,96,.45);border-radius:6px;pointer-events:none}
+.face .fn{font-family:var(--serif);color:var(--gold);font-size:24px}
+.face svg{width:62%;height:auto}
+.face img{display:none}
+.face.has-img{padding:0;border-color:rgba(179,146,96,.5);justify-content:flex-end}
+.face.has-img::before,.face.has-img svg{display:none}
+.face.has-img img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.face.has-img .fn,.face.has-img .fname{position:relative;z-index:1}
+.face.has-img .fn{display:none}
+.face.has-img .fname{width:100%;padding:34px 10px 9%;background:linear-gradient(transparent,rgba(10,9,8,.85) 55%);font-size:clamp(13px,1.8vw,16px);letter-spacing:.04em}
+.face .fname{font-family:var(--serif);color:var(--gold-l);text-transform:uppercase;font-size:clamp(15px,2.2vw,19px);line-height:1.05}
+.shuffle .t-deck .b:nth-child(odd){animation:shufL .45s ease-in-out 3 alternate}
+.shuffle .t-deck .b:nth-child(even){animation:shufR .45s ease-in-out 3 alternate}
+@keyframes shufL{to{transform:translate(-38%,4px) rotate(-6deg)}}
+@keyframes shufR{to{transform:translate(38%,-4px) rotate(6deg)}}
+.drawn .t-deck{opacity:.2;transform:translateY(18px) scale(.92)}
+.drawn .t-card{transform:translateY(-4%) scale(1.06)}
+.flipped .t-card{transform:translateY(-4%) scale(1.06) rotateY(180deg)}
+.t-text{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s}
+.revealed .t-text{opacity:1;transform:none}
+.t-text h3{font-size:clamp(38px,5vw,64px);margin:10px 0 6px}
+.t-date{font-size:14px;color:var(--gold-l);margin-bottom:22px}
+.t-text .label{display:block;margin-top:20px}
+.t-text p{margin:8px 0 0;max-width:52ch}
+.t-text .t-empty{font-style:italic;opacity:.65}
+.t-note{font-size:13px;opacity:.65;margin:24px 0 20px!important}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gcn-back" viewBox="0 0 140 240" preserveAspectRatio="none">
+    <rect width="140" height="240" rx="9" fill="#141210"/>
+    <rect x="5" y="5" width="130" height="230" rx="6" fill="none" stroke="#b39260" stroke-width="1"/>
+    <rect x="10" y="10" width="120" height="220" rx="4" fill="none" stroke="#b39260" stroke-opacity=".45" stroke-width=".6"/>
+    <g fill="none" stroke="#b39260" stroke-opacity=".35" stroke-width=".5"><circle cx="70" cy="120" r="52"/><circle cx="70" cy="120" r="44"/><path d="M70 40V68M70 172V200M18 120H26M114 120H122"/></g>
+    <g fill="#b39260"><path d="M70 50l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M70 178l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><circle cx="20" cy="20" r="1.4"/><circle cx="120" cy="20" r="1.4"/><circle cx="20" cy="220" r="1.4"/><circle cx="120" cy="220" r="1.4"/></g>
+    <path d="M62 80a12 12 0 1 0 16 0a9 9 0 1 1-16 0z" fill="#b39260" fill-opacity=".8"/>
+    <text x="70" y="129" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="26" letter-spacing="3" fill="#d6bf8f">GCN</text>
+    <path d="M44 140H96" stroke="#b39260" stroke-opacity=".6" stroke-width=".6"/>
+  </symbol>
+  <symbol id="arcana-sym" viewBox="0 0 100 100">
+    <g fill="none" stroke="#d6bf8f" stroke-width="1"><circle cx="50" cy="50" r="20"/><circle cx="50" cy="50" r="30" stroke-opacity=".4"/></g>
+    <g stroke="#b39260" stroke-width="1"><path d="M50 6v16M50 78v16M6 50h16M78 50h16M19 19l11 11M70 70l11 11M81 19L70 30M30 70L19 81"/></g>
+    <path d="M50 38l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#d6bf8f"/>
+  </symbol>
+</svg>
+
+<aside class="t-toast" id="t-toast" aria-live="polite">
+  <button class="x" id="t-toast-x" type="button" aria-label="Закрити">×</button>
+  <svg viewBox="0 0 140 240"><use href="#gcn-back"/></svg>
+  <div>
+    <div class="label">Карта дня</div>
+    <h4 id="t-toast-title"></h4>
+    <button class="btn" id="t-open" type="button">Подивитися</button>
+  </div>
+</aside>
+
+<dialog class="tarot" id="tarot" aria-labelledby="t-name">
+  <button type="button" class="m-close" id="t-close" aria-label="Закрити">×</button>
+  <div class="t-stage" id="t-stage">
+    <div class="t-table">
+      <div class="t-deck"><div class="b" style="--i:4"><svg viewBox="0 0 140 240" preserveAspectRatio="none"><use href="#gcn-back"/></svg></div><div class="b" style="--i:3"><svg viewBox="0 0 140 240" preserveAspectRatio="none"><use href="#gcn-back"/></svg></div><div class="b" style="--i:2"><svg viewBox="0 0 140 240" preserveAspectRatio="none"><use href="#gcn-back"/></svg></div><div class="b" style="--i:1"><svg viewBox="0 0 140 240" preserveAspectRatio="none"><use href="#gcn-back"/></svg></div></div>
+      <div class="t-card" id="t-card">
+        <div class="side t-back"><svg viewBox="0 0 140 240" preserveAspectRatio="none"><use href="#gcn-back"/></svg></div>
+        <div class="side face"><img id="t-fimg" alt="" decoding="async"><span class="fn" id="t-fnum"></span><svg viewBox="0 0 100 100"><use href="#arcana-sym"/></svg><span class="fname" id="t-fname"></span></div>
+      </div>
+    </div>
+    <div class="t-text">
+      <div class="label">Карта дня</div>
+      <h3 id="t-name"></h3>
+      <div class="t-date" id="t-date"></div>
+      <span class="label">Значення</span>
+      <p id="t-meaning"></p>
+      <span class="label">Як може проявитися</span>
+      <p id="t-manifest"></p>
+      <p class="t-note">Карта дня відкривається лише один раз на день.</p>
+      <a href="#booking" class="btn" id="t-book" data-service="Ворожіння">Записатися на розклад</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- 08 FOOTER -->
+<style>
+.footer{border-top:1px solid var(--line);padding-block:56px 32px}
+.footer .big{font-family:var(--serif);font-weight:300;color:var(--gold);font-size:10vw;line-height:.9;white-space:nowrap;text-align:center;overflow:hidden}
+.footer .big span{display:inline-block}
+.f-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:48px;font-size:14px}
+.f-cols a{display:block;text-decoration:none;padding:3px 0}.f-cols a:hover{color:var(--gold-l)}
+.f-cols .label{margin-bottom:12px}
+.copy{margin-top:56px;font-size:13px;opacity:.6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:700px){.f-cols{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="footer">
+  <div class="wrap">
+    <div class="big" id="wordmark"><span>GOLDEN CASESNEL</span></div>
+    <div class="f-cols">
+      <div><div class="label">Послуги</div><a href="#services">Ворожіння</a><a href="#services">Ритуали</a><a href="#objects">Предметика</a><a href="#services">Матриця долі</a></div>
+      <div><div class="label">Сайт</div><a href="#about">Про мене</a><a href="#booking">Запис</a></div>
+      <div><div class="label">Контакти</div><a href="https://t.me/goldennel" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/soul_time_see_your_key/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><div class="label">Мова</div><a href="#top" data-lang="uk">Українська</a><a href="#top" data-lang="ru">Русский</a><a href="#top" data-lang="en">English</a></div>
+    </div>
+    <div class="copy"><span>© 2026 GOLDEN CASESNEL</span></div>
+  </div>
+</footer>
+
+<!-- SMOKE LAYER -->
+<style>
+#smoke{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none;mix-blend-mode:screen}
+</style>
+<canvas id="smoke" aria-hidden="true"></canvas>
+
+<script>
+{
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  // Service card accordion (mobile)
+  document.querySelectorAll('.toggle').forEach(btn => {
+    btn.addEventListener('click', () => btn.closest('.card').classList.toggle('open'));
+  });
+
+
+  // Service options keep their Ukrainian name as value, so translation changes only the visible text
+  const select = document.getElementById('f-service');
+  select.querySelectorAll('option').forEach(o => { if (!o.hasAttribute('value')) o.setAttribute('value', o.textContent.trim()); });
+
+  // ===== Sending a request: open Nelya's Telegram chat with the request text ready =====
+  const TG_USER = 'goldennel';
+  const TG_LABELS = {
+    uk: ['Заявка з сайту', "Ім'я", 'Контакт', 'Послуга', 'Формат', 'Онлайн', 'Особисто', 'Дата', 'Коментар'],
+    ru: ['Заявка с сайта', 'Имя', 'Контакт', 'Услуга', 'Формат', 'Онлайн', 'Лично', 'Дата', 'Комментарий'],
+    en: ['Request from the website', 'Name', 'Contact', 'Service', 'Format', 'Online', 'In person', 'Date', 'Comment']
+  };
+  function sendToTelegram(f, formatValue) {
+    const L = TG_LABELS[document.documentElement.lang] || TG_LABELS.uk;
+    const service = f.service.selectedOptions[0] && f.service.value ? f.service.selectedOptions[0].textContent.trim() : '';
+    const date = f.date.value ? f.date.value.split('-').reverse().join('.') : '';
+    const lines = [
+      L[0],
+      L[1] + ': ' + f.name.value.trim(),
+      L[2] + ': ' + f.contact.value.trim(),
+      service && L[3] + ': ' + service,
+      L[4] + ': ' + (formatValue === 'offline' ? L[6] : L[5]),
+      date && L[7] + ': ' + date,
+      f.message.value.trim() && L[8] + ': ' + f.message.value.trim()
+    ].filter(Boolean);
+    const text = lines.join('\n');
+    // open first, while the click still counts as the visitor's action (otherwise browsers block the new tab)
+    window.open('https://t.me/' + TG_USER + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    // backup: put the text on the clipboard in case Telegram doesn't fill it in
+    try { navigator.clipboard.writeText(text).catch(() => {}); } catch (e) {}
+  }
+
+  // ===== Booking modal: opens with the options of the chosen service =====
+  const modal = document.getElementById('book-modal');
+  const mForm = document.getElementById('m-form');
+  const mSel = document.getElementById('m-service');
+  const mTitle = document.getElementById('m-title');
+  const mDone = document.getElementById('m-done');
+
+  function openBooking(service) {
+    mSel.innerHTML = '';
+    const group = service ? [...select.querySelectorAll('optgroup')].find(g => [...g.querySelectorAll('option')].some(o => o.value === service)) : null;
+    if (group) {
+      const opts = [...group.querySelectorAll('option')];
+      opts.forEach(o => mSel.append(new Option(o.textContent, o.value)));
+      mSel.value = service;
+      mTitle.textContent = opts[0].textContent;
+    } else {
+      [...select.querySelectorAll('optgroup')].forEach(g => mSel.append(g.cloneNode(true)));
+      mTitle.textContent = document.getElementById('m-general').textContent;
+    }
+    mForm.reset();
+    if (group) mSel.value = service;
+    mDone.style.display = 'none';
+    modal.showModal();
+    document.documentElement.classList.add('modal-open');
+    document.getElementById('m-name').focus();
+  }
+  document.querySelectorAll('[data-service], .hero .btn').forEach(el => {
+    el.addEventListener('click', e => { e.preventDefault(); openBooking(el.dataset.service || ''); });
+  });
+  document.getElementById('m-close').addEventListener('click', () => modal.close());
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  modal.addEventListener('close', () => { if (!document.querySelector('dialog[open]')) document.documentElement.classList.remove('modal-open'); });
+  mForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = mForm.name.value.trim() && mForm.contact.value.trim() && document.getElementById('m-consent').checked;
+    if (!ok) { mForm.reportValidity(); return; }
+    sendToTelegram(mForm, mForm.querySelector('[name="m-format"]:checked').value);
+    mDone.style.display = 'block';
+    mForm.reset();
+  });
+
+  // Hero video: stay still for people who turned off motion in system settings
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const hv = document.getElementById('hero-video'); hv.removeAttribute('autoplay'); hv.pause(); }
+
+  // Process steps: carousel dots on phones
+  const steps = document.querySelector('.steps');
+  const dots = [...document.querySelectorAll('#step-dots button')];
+  const stepItems = [...steps.children];
+  dots.forEach((d, i) => d.addEventListener('click', () => steps.scrollTo({ left: stepItems[i].offsetLeft - stepItems[0].offsetLeft, behavior: 'smooth' })));
+  steps.addEventListener('scroll', () => {
+    const step = stepItems[1].offsetLeft - stepItems[0].offsetLeft;
+    const i = Math.min(dots.length - 1, Math.round(steps.scrollLeft / step));
+    dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
+  }, { passive: true });
+
+
+  // ===== Card of the day =====
+  // Draft texts (to be checked by Nelya) go into "meaning" (what the card means) and "manifest" (how it may show up) for each card.
+  const TAROT = [
+    { id: 0, img: 'major-00-fool', num: '0', name: { uk: 'Блазень', ru: 'Шут', en: 'The Fool' }, meaning: { uk: "Новий початок, легкість і довіра до життя. День, коли варто зробити крок у невідоме без зайвих сумнівів.", ru: "Новое начало, лёгкость и доверие к жизни. День, когда стоит сделать шаг в неизвестное без лишних сомнений.", en: "A new beginning, lightness and trust in life. A day to step into the unknown without overthinking." }, manifest: { uk: "Спонтанна пропозиція, несподівана поїздка або бажання спробувати щось зовсім нове.", ru: "Спонтанное предложение, неожиданная поездка или желание попробовать что-то совсем новое.", en: "A spontaneous offer, an unexpected trip or a sudden wish to try something completely new." } },
+    { id: 1, img: 'major-01-magician', num: 'I', name: { uk: 'Маг', ru: 'Маг', en: 'The Magician' }, meaning: { uk: "Сила волі та вміння втілювати задумане. Усе потрібне для успіху вже у ваших руках.", ru: "Сила воли и умение воплощать задуманное. Всё нужное для успеха уже в ваших руках.", en: "Willpower and the ability to make ideas real. Everything you need to succeed is already in your hands." }, manifest: { uk: "Вдалі переговори, нова ідея, яку легко запустити, або момент, коли ваше слово важить більше, ніж зазвичай.", ru: "Удачные переговоры, новая идея, которую легко запустить, или момент, когда ваше слово весит больше обычного.", en: "Successful talks, a new idea that is easy to launch, or a moment when your words carry more weight than usual." } },
+    { id: 2, img: 'major-02-high-priestess', num: 'II', name: { uk: 'Верховна Жриця', ru: 'Верховная Жрица', en: 'The High Priestess' }, meaning: { uk: "Інтуїція, таємне знання й тиша. Відповідь прийде зсередини, а не ззовні.", ru: "Интуиция, тайное знание и тишина. Ответ придёт изнутри, а не снаружи.", en: "Intuition, hidden knowledge and silence. The answer will come from within, not from outside." }, manifest: { uk: "Віщий сон, сильне передчуття, інформація, яку поки краще тримати при собі.", ru: "Вещий сон, сильное предчувствие, информация, которую пока лучше держать при себе.", en: "A prophetic dream, a strong hunch, or information that is better kept to yourself for now." } },
+    { id: 3, img: 'major-03-empress', num: 'III', name: { uk: 'Імператриця', ru: 'Императрица', en: 'The Empress' }, meaning: { uk: "Достаток, жіночність і творча сила. Час піклуватися про себе й дозволити собі насолоду.", ru: "Изобилие, женственность и творческая сила. Время заботиться о себе и позволить себе удовольствие.", en: "Abundance, femininity and creative power. A time to care for yourself and allow yourself pleasure." }, manifest: { uk: "Приємна покупка, затишок удома, увага й турбота від близьких, творче натхнення.", ru: "Приятная покупка, уют дома, внимание и забота близких, творческое вдохновение.", en: "A pleasant purchase, comfort at home, care from loved ones or a wave of creative inspiration." } },
+    { id: 4, img: 'major-04-emperor', num: 'IV', name: { uk: 'Імператор', ru: 'Император', en: 'The Emperor' }, meaning: { uk: "Порядок, стабільність і відповідальність. День, щоб узяти ситуацію під контроль.", ru: "Порядок, стабильность и ответственность. День, чтобы взять ситуацию под контроль.", en: "Order, stability and responsibility. A day to take the situation under control." }, manifest: { uk: "Розмова з керівником чи впливовою людиною, важливі документи, потреба чітко поставити межі.", ru: "Разговор с руководителем или влиятельным человеком, важные документы, необходимость чётко обозначить границы.", en: "A talk with a boss or an influential person, important paperwork, or a need to set clear boundaries." } },
+    { id: 5, img: 'major-05-hierophant', num: 'V', name: { uk: 'Ієрофант', ru: 'Иерофант', en: 'The Hierophant' }, meaning: { uk: "Традиції, навчання й мудра порада. Варто прислухатися до досвіду наставника.", ru: "Традиции, обучение и мудрый совет. Стоит прислушаться к опыту наставника.", en: "Tradition, learning and wise advice. It is worth listening to a mentor's experience." }, manifest: { uk: "Корисна консультація, навчання, сімейна подія або важлива порада від старшої людини.", ru: "Полезная консультация, обучение, семейное событие или важный совет от старшего человека.", en: "A helpful consultation, a course, a family occasion or important advice from someone older." } },
+    { id: 6, img: 'major-06-lovers', num: 'VI', name: { uk: 'Закохані', ru: 'Влюблённые', en: 'The Lovers' }, meaning: { uk: "Любов, гармонія та вибір серцем. День важливих рішень у стосунках.", ru: "Любовь, гармония и выбор сердцем. День важных решений в отношениях.", en: "Love, harmony and choosing with your heart. A day of important decisions in relationships." }, manifest: { uk: "Романтична зустріч, щира розмова з партнером або вибір між двома шляхами.", ru: "Романтическая встреча, искренний разговор с партнёром или выбор между двумя путями.", en: "A romantic meeting, an honest talk with your partner, or a choice between two paths." } },
+    { id: 7, img: 'major-07-chariot', num: 'VII', name: { uk: 'Колісниця', ru: 'Колесница', en: 'The Chariot' }, meaning: { uk: "Рух уперед, перемога й цілеспрямованість. Ви тримаєте кермо свого життя.", ru: "Движение вперёд, победа и целеустремлённость. Вы держите руль своей жизни.", en: "Moving forward, victory and determination. You hold the reins of your life." }, manifest: { uk: "Поїздка, швидке просування у справах, успіх завдяки наполегливості.", ru: "Поездка, быстрое продвижение в делах, успех благодаря настойчивости.", en: "A journey, quick progress in your affairs, success thanks to persistence." } },
+    { id: 8, img: 'major-08-strength', num: 'VIII', name: { uk: 'Сила', ru: 'Сила', en: 'Strength' }, meaning: { uk: "Внутрішня сила, терпіння й м'якість. Справжня сила — у спокої, а не в тиску.", ru: "Внутренняя сила, терпение и мягкость. Настоящая сила — в спокойствии, а не в давлении.", en: "Inner strength, patience and gentleness. True power lies in calm, not in pressure." }, manifest: { uk: "Ситуація, де треба стримати емоції; вам вдасться м'яко переконати іншого.", ru: "Ситуация, где нужно сдержать эмоции; вам удастся мягко убедить другого.", en: "A situation that asks you to hold back emotions; you will gently win someone over." } },
+    { id: 9, img: 'major-09-hermit', num: 'IX', name: { uk: 'Відлюдник', ru: 'Отшельник', en: 'The Hermit' }, meaning: { uk: "Самотність, мудрість і пошук істини. Час побути наодинці з собою.", ru: "Одиночество, мудрость и поиск истины. Время побыть наедине с собой.", en: "Solitude, wisdom and the search for truth. A time to be alone with yourself." }, manifest: { uk: "Бажання тиші, усвідомлення важливої речі, корисна книга чи медитація.", ru: "Желание тишины, осознание важной вещи, полезная книга или медитация.", en: "A wish for quiet, an important realisation, a helpful book or a meditation." } },
+    { id: 10, img: 'major-10-wheel-of-fortune', num: 'X', name: { uk: 'Колесо Фортуни', ru: 'Колесо Фортуны', en: 'Wheel of Fortune' }, meaning: { uk: "Доля, цикли й зміни. Колесо обертається — і цього разу на вашу користь.", ru: "Судьба, циклы и перемены. Колесо вращается — и в этот раз в вашу пользу.", en: "Fate, cycles and change. The wheel is turning — and this time in your favour." }, manifest: { uk: "Щасливий випадок, несподівана новина, ситуація, що раптом змінюється.", ru: "Счастливый случай, неожиданная новость, ситуация, которая вдруг меняется.", en: "A lucky chance, unexpected news, or a situation that suddenly shifts." } },
+    { id: 11, img: 'major-11-justice', num: 'XI', name: { uk: 'Справедливість', ru: 'Справедливость', en: 'Justice' }, meaning: { uk: "Справедливість, рівновага й наслідки вчинків. Отримуєте те, що посіяли.", ru: "Справедливость, равновесие и последствия поступков. Получаете то, что посеяли.", en: "Justice, balance and the consequences of actions. You reap what you have sown." }, manifest: { uk: "Підписання документів, чесне рішення, відновлення справедливості.", ru: "Подписание документов, честное решение, восстановление справедливости.", en: "Signing documents, a fair decision, or justice being restored." } },
+    { id: 12, img: 'major-12-hanged-man', num: 'XII', name: { uk: 'Повішений', ru: 'Повешенный', en: 'The Hanged Man' }, meaning: { uk: "Пауза, новий погляд і відпускання. Іноді, щоб рухатися вперед, треба зупинитися.", ru: "Пауза, новый взгляд и отпускание. Иногда, чтобы двигаться вперёд, нужно остановиться.", en: "A pause, a new perspective and letting go. Sometimes you have to stop in order to move forward." }, manifest: { uk: "Затримка у справах, яка зрештою піде на користь; ви побачите ситуацію під іншим кутом.", ru: "Задержка в делах, которая в итоге пойдёт на пользу; вы увидите ситуацию под другим углом.", en: "A delay that turns out to be helpful; you will see the situation from a different angle." } },
+    { id: 13, img: 'major-13-death', num: 'XIII', name: { uk: 'Смерть', ru: 'Смерть', en: 'Death' }, meaning: { uk: "Трансформація й завершення етапу. Старе йде, щоб звільнити місце новому.", ru: "Трансформация и завершение этапа. Старое уходит, чтобы освободить место новому.", en: "Transformation and the end of a chapter. The old leaves to make room for the new." }, manifest: { uk: "Бажання позбутися зайвого, завершення справи чи стосунків, що себе вичерпали, внутрішнє оновлення.", ru: "Желание избавиться от лишнего, завершение дела или отношений, которые себя исчерпали, внутреннее обновление.", en: "An urge to clear out the unnecessary, closing a matter or relationship that has run its course, inner renewal." } },
+    { id: 14, img: 'major-14-temperance', num: 'XIV', name: { uk: 'Помірність', ru: 'Умеренность', en: 'Temperance' }, meaning: { uk: "Гармонія, міра й зцілення. Знайдіть золоту середину в усьому.", ru: "Гармония, мера и исцеление. Найдите золотую середину во всём.", en: "Harmony, moderation and healing. Find the middle way in everything." }, manifest: { uk: "Примирення, спокійний день, відновлення сил, вдалий компроміс.", ru: "Примирение, спокойный день, восстановление сил, удачный компромисс.", en: "Reconciliation, a calm day, restored energy, a good compromise." } },
+    { id: 15, img: 'major-15-devil', num: 'XV', name: { uk: 'Диявол', ru: 'Дьявол', en: 'The Devil' }, meaning: { uk: "Спокуси, залежності й матеріальне. Помітьте, що тримає вас сильніше, ніж хотілося б.", ru: "Искушения, зависимости и материальное. Заметьте, что держит вас сильнее, чем хотелось бы.", en: "Temptation, attachment and the material. Notice what holds you tighter than you would like." }, manifest: { uk: "Спокуса витратити зайве, маніпуляція з боку інших, сильна пристрасть.", ru: "Соблазн потратить лишнее, манипуляция со стороны других, сильная страсть.", en: "A temptation to overspend, manipulation from others, or a strong passion." } },
+    { id: 16, img: 'major-16-tower', num: 'XVI', name: { uk: 'Вежа', ru: 'Башня', en: 'The Tower' }, meaning: { uk: "Раптові зміни й руйнування ілюзій. Те, що трималося на хиткому, відпадає.", ru: "Внезапные перемены и разрушение иллюзий. То, что держалось на шатком, уходит.", en: "Sudden change and shattered illusions. Whatever stood on shaky ground falls away." }, manifest: { uk: "Несподівана новина, зміна планів, правда, що раптом виходить назовні.", ru: "Неожиданная новость, смена планов, правда, которая вдруг выходит наружу.", en: "Unexpected news, a change of plans, or a truth that suddenly comes out." } },
+    { id: 17, img: 'major-17-star', num: 'XVII', name: { uk: 'Зірка', ru: 'Звезда', en: 'The Star' }, meaning: { uk: "Надія, натхнення й віра в майбутнє. Все поступово стає на свої місця.", ru: "Надежда, вдохновение и вера в будущее. Всё постепенно встаёт на свои места.", en: "Hope, inspiration and faith in the future. Everything is gradually falling into place." }, manifest: { uk: "Приємна новина, творчий підйом, відчуття легкості й підтримки Всесвіту.", ru: "Приятная новость, творческий подъём, ощущение лёгкости и поддержки Вселенной.", en: "Good news, a creative high, a feeling of lightness and support from the universe." } },
+    { id: 18, img: 'major-18-moon', num: 'XVIII', name: { uk: 'Місяць', ru: 'Луна', en: 'The Moon' }, meaning: { uk: "Ілюзії, страхи й підсвідоме. Не все таке, яким здається.", ru: "Иллюзии, страхи и подсознание. Не всё таково, каким кажется.", en: "Illusions, fears and the subconscious. Not everything is as it seems." }, manifest: { uk: "Тривожні думки, яскраві сни, неясна ситуація; рішення краще відкласти.", ru: "Тревожные мысли, яркие сны, неясная ситуация; решение лучше отложить.", en: "Anxious thoughts, vivid dreams, an unclear situation; better to postpone decisions." } },
+    { id: 19, img: 'major-19-sun', num: 'XIX', name: { uk: 'Сонце', ru: 'Солнце', en: 'The Sun' }, meaning: { uk: "Радість, успіх і життєва сила. Один із найсвітліших днів.", ru: "Радость, успех и жизненная сила. Один из самых светлых дней.", en: "Joy, success and vitality. One of the brightest days." }, manifest: { uk: "Гарний настрій, визнання, теплий час з дітьми чи близькими, удача у справах.", ru: "Хорошее настроение, признание, тёплое время с детьми или близкими, удача в делах.", en: "A good mood, recognition, warm time with children or loved ones, success in your affairs." } },
+    { id: 20, img: 'major-20-judgement', num: 'XX', name: { uk: 'Суд', ru: 'Суд', en: 'Judgement' }, meaning: { uk: "Пробудження, оновлення й поклик. Минуле повертається, щоб ви могли його завершити.", ru: "Пробуждение, обновление и зов. Прошлое возвращается, чтобы вы могли его завершить.", en: "Awakening, renewal and a calling. The past returns so that you can complete it." }, manifest: { uk: "Звістка з минулого, повернення до старої справи, важливе усвідомлення.", ru: "Весть из прошлого, возвращение к старому делу, важное осознание.", en: "News from the past, a return to an old project, an important realisation." } },
+    { id: 21, img: 'major-21-world', num: 'XXI', name: { uk: 'Світ', ru: 'Мир', en: 'The World' }, meaning: { uk: "Завершеність, цілісність і гармонія зі світом. Цикл замкнувся — ви досягли мети.", ru: "Завершённость, целостность и гармония с миром. Цикл замкнулся — вы достигли цели.", en: "Completion, wholeness and harmony with the world. A cycle is complete — you have reached your goal." }, manifest: { uk: "Успішне завершення справи, подорож, відчуття, що все на своєму місці.", ru: "Успешное завершение дела, путешествие, ощущение, что всё на своём месте.", en: "A project successfully completed, travel, a feeling that everything is in its place." } },
+    // Minor Arcana
+    { id: 22, img: 'wands-01-ace', num: '', name: { uk: "Туз Жезлів", ru: "Туз Жезлов", en: "Ace of Wands" }, meaning: { uk: "Іскра нової ідеї та прилив енергії. Чудовий день, щоб почати те, що давно хотілося.", ru: "Искра новой идеи и прилив энергии. Отличный день, чтобы начать то, что давно хотелось.", en: "The spark of a new idea and a surge of energy. A great day to start what you have long wanted to." }, manifest: { uk: "Раптове натхнення, нова пропозиція, бажання діяти тут і зараз.", ru: "Внезапное вдохновение, новое предложение, желание действовать здесь и сейчас.", en: "Sudden inspiration, a new offer, an urge to act here and now." } },
+    { id: 23, img: 'wands-02-02', num: '', name: { uk: "Двійка Жезлів", ru: "Двойка Жезлов", en: "Two of Wands" }, meaning: { uk: "Планування та погляд у майбутнє. Ви стоїте на порозі вибору напрямку.", ru: "Планирование и взгляд в будущее. Вы стоите на пороге выбора направления.", en: "Planning and looking ahead. You stand at the threshold of choosing a direction." }, manifest: { uk: "Думки про переїзд чи нову справу, розмова про плани, пошук ширших можливостей.", ru: "Мысли о переезде или новом деле, разговор о планах, поиск более широких возможностей.", en: "Thoughts of moving or a new venture, a talk about plans, looking for wider opportunities." } },
+    { id: 24, img: 'wands-03-03', num: '', name: { uk: "Трійка Жезлів", ru: "Тройка Жезлов", en: "Three of Wands" }, meaning: { uk: "Перші результати та розширення горизонтів. Ваші зусилля починають окуповуватися.", ru: "Первые результаты и расширение горизонтов. Ваши усилия начинают окупаться.", en: "First results and widening horizons. Your efforts are starting to pay off." }, manifest: { uk: "Новини здалеку, вдала домовленість, відчуття, що справа зрушила з місця.", ru: "Новости издалека, удачная договорённость, ощущение, что дело сдвинулось с места.", en: "News from afar, a good agreement, a feeling that things are finally moving." } },
+    { id: 25, img: 'wands-04-04', num: '', name: { uk: "Четвірка Жезлів", ru: "Четвёрка Жезлов", en: "Four of Wands" }, meaning: { uk: "Свято, радість і стабільність. Час розділити успіх із близькими.", ru: "Праздник, радость и стабильность. Время разделить успех с близкими.", en: "Celebration, joy and stability. A time to share success with loved ones." }, manifest: { uk: "Сімейне свято, затишна зустріч, приємні клопоти вдома.", ru: "Семейный праздник, уютная встреча, приятные хлопоты дома.", en: "A family celebration, a cosy gathering, pleasant chores at home." } },
+    { id: 26, img: 'wands-05-05', num: '', name: { uk: "П'ятірка Жезлів", ru: "Пятёрка Жезлов", en: "Five of Wands" }, meaning: { uk: "Суперництво, суперечки й зіткнення думок. Енергія б'є через край, але розходиться в різні боки.", ru: "Соперничество, споры и столкновение мнений. Энергия бьёт через край, но расходится в разные стороны.", en: "Rivalry, arguments and clashing opinions. Energy overflows but scatters in all directions." }, manifest: { uk: "Дрібні конфлікти, конкуренція на роботі, суперечка, у якій кожен говорить своє.", ru: "Мелкие конфликты, конкуренция на работе, спор, в котором каждый говорит своё.", en: "Small conflicts, competition at work, an argument where everyone talks past each other." } },
+    { id: 27, img: 'wands-06-06', num: '', name: { uk: "Шістка Жезлів", ru: "Шестёрка Жезлов", en: "Six of Wands" }, meaning: { uk: "Перемога та визнання. Ваші зусилля помітили й оцінили.", ru: "Победа и признание. Ваши усилия заметили и оценили.", en: "Victory and recognition. Your efforts have been noticed and appreciated." }, manifest: { uk: "Похвала, добра новина, публічний успіх або вдалий виступ.", ru: "Похвала, хорошая новость, публичный успех или удачное выступление.", en: "Praise, good news, public success or a well-received performance." } },
+    { id: 28, img: 'wands-07-07', num: '', name: { uk: "Сімка Жезлів", ru: "Семёрка Жезлов", en: "Seven of Wands" }, meaning: { uk: "Відстоювання своєї позиції. Не здавайтеся, навіть якщо тиснуть з усіх боків.", ru: "Отстаивание своей позиции. Не сдавайтесь, даже если давят со всех сторон.", en: "Standing your ground. Do not give up, even under pressure from all sides." }, manifest: { uk: "Потреба захистити свою думку, критика, яку варто витримати спокійно.", ru: "Необходимость защитить своё мнение, критика, которую стоит выдержать спокойно.", en: "A need to defend your view, criticism worth meeting calmly." } },
+    { id: 29, img: 'wands-08-08', num: '', name: { uk: "Вісімка Жезлів", ru: "Восьмёрка Жезлов", en: "Eight of Wands" }, meaning: { uk: "Швидкість, новини й рух. Події розвиваються стрімко.", ru: "Скорость, новости и движение. События развиваются стремительно.", en: "Speed, news and movement. Events are unfolding fast." }, manifest: { uk: "Повідомлення, дзвінки, раптова поїздка, справи, що вирішуються швидше, ніж очікували.", ru: "Сообщения, звонки, внезапная поездка, дела, которые решаются быстрее, чем ожидалось.", en: "Messages, calls, a sudden trip, matters resolving faster than expected." } },
+    { id: 30, img: 'wands-09-09', num: '', name: { uk: "Дев'ятка Жезлів", ru: "Девятка Жезлов", en: "Nine of Wands" }, meaning: { uk: "Стійкість і остання межа. Ви втомилися, але майже дійшли до мети.", ru: "Стойкость и последний рубеж. Вы устали, но почти дошли до цели.", en: "Resilience and the last stretch. You are tired but almost at the goal." }, manifest: { uk: "Втома, обережність, бажання захиститися; ще трохи зусиль — і буде результат.", ru: "Усталость, осторожность, желание защититься; ещё немного усилий — и будет результат.", en: "Fatigue, caution, a wish to protect yourself; a little more effort and the result will come." } },
+    { id: 31, img: 'wands-10-10', num: '', name: { uk: "Десятка Жезлів", ru: "Десятка Жезлов", en: "Ten of Wands" }, meaning: { uk: "Тягар відповідальності. Ви взяли на себе забагато — час щось відпустити.", ru: "Груз ответственности. Вы взяли на себя слишком много — время что-то отпустить.", en: "The burden of responsibility. You have taken on too much — time to let something go." }, manifest: { uk: "Перевантаження справами, бажання все зробити самій, потреба делегувати.", ru: "Перегрузка делами, желание всё сделать самой, необходимость делегировать.", en: "Too many tasks, a wish to do everything yourself, a need to delegate." } },
+    { id: 32, img: 'wands-11-page', num: '', name: { uk: "Паж Жезлів", ru: "Паж Жезлов", en: "Page of Wands" }, meaning: { uk: "Цікавість і жага нового. День для натхненних ідей і перших кроків.", ru: "Любопытство и жажда нового. День для вдохновлённых идей и первых шагов.", en: "Curiosity and a thirst for the new. A day for inspired ideas and first steps." }, manifest: { uk: "Цікава новина, пропозиція навчання, бажання спробувати щось сміливе.", ru: "Интересная новость, предложение обучения, желание попробовать что-то смелое.", en: "Interesting news, an offer to learn, a wish to try something bold." } },
+    { id: 33, img: 'wands-12-knight', num: '', name: { uk: "Лицар Жезлів", ru: "Рыцарь Жезлов", en: "Knight of Wands" }, meaning: { uk: "Пристрасть, сміливість і порив. Ви готові діяти — тільки не поспішайте надто сильно.", ru: "Страсть, смелость и порыв. Вы готовы действовать — только не спешите слишком сильно.", en: "Passion, courage and drive. You are ready to act — just do not rush too much." }, manifest: { uk: "Спонтанне рішення, поїздка, палка розмова, бажання все змінити одразу.", ru: "Спонтанное решение, поездка, горячий разговор, желание всё изменить сразу.", en: "A spontaneous decision, a trip, a heated talk, a wish to change everything at once." } },
+    { id: 34, img: 'wands-13-queen', num: '', name: { uk: "Королева Жезлів", ru: "Королева Жезлов", en: "Queen of Wands" }, meaning: { uk: "Впевненість, чарівність і тепло. Ви притягуєте людей своєю енергією.", ru: "Уверенность, обаяние и тепло. Вы притягиваете людей своей энергией.", en: "Confidence, charm and warmth. Your energy draws people to you." }, manifest: { uk: "Увага оточення, вдале знайомство, день, коли все виходить легко.", ru: "Внимание окружающих, удачное знакомство, день, когда всё получается легко.", en: "Attention from others, a good new acquaintance, a day when everything comes easily." } },
+    { id: 35, img: 'wands-14-king', num: '', name: { uk: "Король Жезлів", ru: "Король Жезлов", en: "King of Wands" }, meaning: { uk: "Лідерство та бачення. Беріть ініціативу — вам довіряють.", ru: "Лидерство и видение. Берите инициативу — вам доверяют.", en: "Leadership and vision. Take the initiative — people trust you." }, manifest: { uk: "Можливість очолити справу, важливе рішення, підтримка впливової людини.", ru: "Возможность возглавить дело, важное решение, поддержка влиятельного человека.", en: "A chance to lead, an important decision, support from an influential person." } },
+    { id: 36, img: 'cups-01-ace', num: '', name: { uk: "Туз Кубків", ru: "Туз Кубков", en: "Ace of Cups" }, meaning: { uk: "Нове почуття та відкрите серце. День, наповнений любов'ю й теплом.", ru: "Новое чувство и открытое сердце. День, наполненный любовью и теплом.", en: "A new feeling and an open heart. A day filled with love and warmth." }, manifest: { uk: "Зворушлива зустріч, освідчення, сльози радості, бажання піклуватися.", ru: "Трогательная встреча, признание, слёзы радости, желание заботиться.", en: "A touching meeting, a confession of feelings, tears of joy, a wish to care." } },
+    { id: 37, img: 'cups-02-02', num: '', name: { uk: "Двійка Кубків", ru: "Двойка Кубков", en: "Two of Cups" }, meaning: { uk: "Взаємність і союз. Між вами та іншою людиною виникає справжній зв'язок.", ru: "Взаимность и союз. Между вами и другим человеком возникает настоящая связь.", en: "Mutuality and union. A real connection forms between you and another person." }, manifest: { uk: "Романтичне побачення, примирення, щира розмова, нова дружба.", ru: "Романтическое свидание, примирение, искренний разговор, новая дружба.", en: "A romantic date, reconciliation, a heartfelt talk, a new friendship." } },
+    { id: 38, img: 'cups-03-03', num: '', name: { uk: "Трійка Кубків", ru: "Тройка Кубков", en: "Three of Cups" }, meaning: { uk: "Радість, дружба й свято. Час розділити щастя з подругами.", ru: "Радость, дружба и праздник. Время разделить счастье с подругами.", en: "Joy, friendship and celebration. A time to share happiness with friends." }, manifest: { uk: "Зустріч із друзями, вечірка, приємна новина, яку хочеться відсвяткувати.", ru: "Встреча с друзьями, вечеринка, приятная новость, которую хочется отпраздновать.", en: "Meeting friends, a party, good news worth celebrating." } },
+    { id: 39, img: 'cups-04-04', num: '', name: { uk: "Четвірка Кубків", ru: "Четвёрка Кубков", en: "Four of Cups" }, meaning: { uk: "Апатія й неуважність. Ви можете не помітити подарунок долі, що вже поруч.", ru: "Апатия и невнимательность. Вы можете не заметить подарок судьбы, который уже рядом.", en: "Apathy and inattention. You may miss a gift of fate that is already close by." }, manifest: { uk: "Нудьга, незадоволення, пропозиція, яку легко пропустити, якщо не придивитися.", ru: "Скука, неудовлетворённость, предложение, которое легко пропустить, если не присмотреться.", en: "Boredom, dissatisfaction, an offer that is easy to overlook if you do not look closely." } },
+    { id: 40, img: 'cups-05-05', num: '', name: { uk: "П'ятірка Кубків", ru: "Пятёрка Кубков", en: "Five of Cups" }, meaning: { uk: "Смуток і жаль про втрачене. Але не все втрачено — озирніться.", ru: "Грусть и сожаление об утраченном. Но не всё потеряно — оглянитесь.", en: "Sadness and regret over what was lost. But not all is lost — look around." }, manifest: { uk: "Розчарування, спогади про минуле; підтримка знайдеться там, де ви її не чекали.", ru: "Разочарование, воспоминания о прошлом; поддержка найдётся там, где вы её не ждали.", en: "Disappointment, memories of the past; support will come from where you did not expect it." } },
+    { id: 41, img: 'cups-06-06', num: '', name: { uk: "Шістка Кубків", ru: "Шестёрка Кубков", en: "Six of Cups" }, meaning: { uk: "Ностальгія, дитинство й теплі спогади. Минуле дарує щось приємне.", ru: "Ностальгия, детство и тёплые воспоминания. Прошлое дарит что-то приятное.", en: "Nostalgia, childhood and warm memories. The past brings something pleasant." }, manifest: { uk: "Зустріч зі старим другом, подарунок, спогади, що гріють душу.", ru: "Встреча со старым другом, подарок, воспоминания, которые греют душу.", en: "Meeting an old friend, a gift, memories that warm the heart." } },
+    { id: 42, img: 'cups-07-07', num: '', name: { uk: "Сімка Кубків", ru: "Семёрка Кубков", en: "Seven of Cups" }, meaning: { uk: "Мрії, ілюзії та багато варіантів. Важливо відрізнити бажане від реального.", ru: "Мечты, иллюзии и множество вариантов. Важно отличить желаемое от реального.", en: "Dreams, illusions and many options. It is important to tell wishes from reality." }, manifest: { uk: "Складний вибір, фантазії, спокуса, яка може виявитися порожньою.", ru: "Сложный выбор, фантазии, соблазн, который может оказаться пустым.", en: "A difficult choice, daydreams, a temptation that may turn out to be empty." } },
+    { id: 43, img: 'cups-08-08', num: '', name: { uk: "Вісімка Кубків", ru: "Восьмёрка Кубков", en: "Eight of Cups" }, meaning: { uk: "Відхід від того, що більше не наповнює. Душа шукає глибшого сенсу.", ru: "Уход от того, что больше не наполняет. Душа ищет более глубокого смысла.", en: "Walking away from what no longer fulfils you. The soul seeks a deeper meaning." }, manifest: { uk: "Бажання залишити роботу, стосунки чи звичку; потреба в самоті й пошуку.", ru: "Желание оставить работу, отношения или привычку; потребность в уединении и поиске.", en: "A wish to leave a job, a relationship or a habit; a need for solitude and searching." } },
+    { id: 44, img: 'cups-09-09', num: '', name: { uk: "Дев'ятка Кубків", ru: "Девятка Кубков", en: "Nine of Cups" }, meaning: { uk: "Здійснення бажань і задоволення. Карта мрії — загадайте бажання.", ru: "Исполнение желаний и удовлетворение. Карта мечты — загадайте желание.", en: "Wishes fulfilled and contentment. The wish card — make a wish." }, manifest: { uk: "Приємний сюрприз, виконана мрія, смачна вечеря, відчуття, що все вдалося.", ru: "Приятный сюрприз, исполненная мечта, вкусный ужин, ощущение, что всё удалось.", en: "A pleasant surprise, a dream come true, a delicious dinner, a feeling that all went well." } },
+    { id: 45, img: 'cups-10-10', num: '', name: { uk: "Десятка Кубків", ru: "Десятка Кубков", en: "Ten of Cups" }, meaning: { uk: "Сімейне щастя й гармонія. Любов і спокій у домі.", ru: "Семейное счастье и гармония. Любовь и покой в доме.", en: "Family happiness and harmony. Love and peace at home." }, manifest: { uk: "Теплий день із родиною, примирення, відчуття, що ви на своєму місці.", ru: "Тёплый день с семьёй, примирение, ощущение, что вы на своём месте.", en: "A warm day with family, reconciliation, a feeling of being where you belong." } },
+    { id: 46, img: 'cups-11-page', num: '', name: { uk: "Паж Кубків", ru: "Паж Кубков", en: "Page of Cups" }, meaning: { uk: "Ніжність, чутливість і приємні новини. Серце відкрите до нового.", ru: "Нежность, чувствительность и приятные новости. Сердце открыто новому.", en: "Tenderness, sensitivity and pleasant news. The heart is open to the new." }, manifest: { uk: "Освідчення, творча ідея, повідомлення, що змусить усміхнутися.", ru: "Признание в чувствах, творческая идея, сообщение, которое заставит улыбнуться.", en: "A confession of feelings, a creative idea, a message that will make you smile." } },
+    { id: 47, img: 'cups-12-knight', num: '', name: { uk: "Лицар Кубків", ru: "Рыцарь Кубков", en: "Knight of Cups" }, meaning: { uk: "Романтика та пропозиція. Хтось іде до вас із відкритим серцем.", ru: "Романтика и предложение. Кто-то идёт к вам с открытым сердцем.", en: "Romance and an offer. Someone is coming to you with an open heart." }, manifest: { uk: "Запрошення, романтичний жест, пропозиція від людини, яка вам симпатизує.", ru: "Приглашение, романтический жест, предложение от человека, который вам симпатизирует.", en: "An invitation, a romantic gesture, an offer from someone who likes you." } },
+    { id: 48, img: 'cups-13-queen', num: '', name: { uk: "Королева Кубків", ru: "Королева Кубков", en: "Queen of Cups" }, meaning: { uk: "Інтуїція, співчуття й емоційна мудрість. Довіряйте своїм почуттям.", ru: "Интуиция, сочувствие и эмоциональная мудрость. Доверяйте своим чувствам.", en: "Intuition, compassion and emotional wisdom. Trust your feelings." }, manifest: { uk: "Людина, якій потрібна ваша підтримка; сильне передчуття, що справдиться.", ru: "Человек, которому нужна ваша поддержка; сильное предчувствие, которое сбудется.", en: "Someone who needs your support; a strong hunch that will come true." } },
+    { id: 49, img: 'cups-14-king', num: '', name: { uk: "Король Кубків", ru: "Король Кубков", en: "King of Cups" }, meaning: { uk: "Емоційна зрілість і спокій. Ви зберігаєте рівновагу навіть у бурю.", ru: "Эмоциональная зрелость и спокойствие. Вы сохраняете равновесие даже в бурю.", en: "Emotional maturity and calm. You keep your balance even in a storm." }, manifest: { uk: "Мудра порада, підтримка чоловіка чи наставника, спокійне вирішення конфлікту.", ru: "Мудрый совет, поддержка мужчины или наставника, спокойное решение конфликта.", en: "Wise advice, support from a man or a mentor, a calm resolution of a conflict." } },
+    { id: 50, img: 'swords-01-ace', num: '', name: { uk: "Туз Мечів", ru: "Туз Мечей", en: "Ace of Swords" }, meaning: { uk: "Ясність розуму й правда. Час чітких рішень і чесних слів.", ru: "Ясность ума и правда. Время чётких решений и честных слов.", en: "Clarity of mind and truth. A time for clear decisions and honest words." }, manifest: { uk: "Важлива ідея, прорив у вирішенні проблеми, розмова, що розставляє все на місця.", ru: "Важная идея, прорыв в решении проблемы, разговор, который расставляет всё по местам.", en: "An important idea, a breakthrough on a problem, a talk that puts everything in place." } },
+    { id: 51, img: 'swords-02-02', num: '', name: { uk: "Двійка Мечів", ru: "Двойка Мечей", en: "Two of Swords" }, meaning: { uk: "Нерішучість і внутрішній вибір. Ви уникаєте рішення, але воно чекає на вас.", ru: "Нерешительность и внутренний выбор. Вы избегаете решения, но оно ждёт вас.", en: "Indecision and an inner choice. You are avoiding a decision, but it is waiting for you." }, manifest: { uk: "Складний вибір між двома варіантами, небажання бачити очевидне.", ru: "Сложный выбор между двумя вариантами, нежелание видеть очевидное.", en: "A hard choice between two options, an unwillingness to see the obvious." } },
+    { id: 52, img: 'swords-03-03', num: '', name: { uk: "Трійка Мечів", ru: "Тройка Мечей", en: "Three of Swords" }, meaning: { uk: "Сердечний біль і розчарування. Біль, який веде до очищення.", ru: "Сердечная боль и разочарование. Боль, которая ведёт к очищению.", en: "Heartache and disappointment. Pain that leads to cleansing." }, manifest: { uk: "Неприємна правда, сльози, образа; важливо дозволити собі прожити емоції.", ru: "Неприятная правда, слёзы, обида; важно позволить себе прожить эмоции.", en: "An unpleasant truth, tears, hurt feelings; it is important to let yourself feel them." } },
+    { id: 53, img: 'swords-04-04', num: '', name: { uk: "Четвірка Мечів", ru: "Четвёрка Мечей", en: "Four of Swords" }, meaning: { uk: "Відпочинок і відновлення. Тілу й розуму потрібна пауза.", ru: "Отдых и восстановление. Телу и уму нужна пауза.", en: "Rest and recovery. Body and mind need a pause." }, manifest: { uk: "Бажання виспатися, тихий день, відкладені справи, час для себе.", ru: "Желание выспаться, тихий день, отложенные дела, время для себя.", en: "A wish to sleep in, a quiet day, postponed tasks, time for yourself." } },
+    { id: 54, img: 'swords-05-05', num: '', name: { uk: "П'ятірка Мечів", ru: "Пятёрка Мечей", en: "Five of Swords" }, meaning: { uk: "Конфлікт і перемога будь-якою ціною. Чи варта вона того?", ru: "Конфликт и победа любой ценой. Стоит ли она того?", en: "Conflict and victory at any cost. Is it worth it?" }, manifest: { uk: "Суперечка, після якої лишається неприємний осад; варто обрати мир, а не правоту.", ru: "Спор, после которого остаётся неприятный осадок; стоит выбрать мир, а не правоту.", en: "An argument that leaves a bad aftertaste; better to choose peace over being right." } },
+    { id: 55, img: 'swords-06-06', num: '', name: { uk: "Шістка Мечів", ru: "Шестёрка Мечей", en: "Six of Swords" }, meaning: { uk: "Перехід до спокійніших часів. Ви залишаєте труднощі позаду.", ru: "Переход к более спокойным временам. Вы оставляете трудности позади.", en: "Moving towards calmer times. You are leaving difficulties behind." }, manifest: { uk: "Поїздка, переїзд, поступове полегшення після важкого періоду.", ru: "Поездка, переезд, постепенное облегчение после тяжёлого периода.", en: "A trip, a move, gradual relief after a hard period." } },
+    { id: 56, img: 'swords-07-07', num: '', name: { uk: "Сімка Мечів", ru: "Семёрка Мечей", en: "Seven of Swords" }, meaning: { uk: "Хитрість і прихована гра. Будьте уважні до того, що відбувається за спиною.", ru: "Хитрость и скрытая игра. Будьте внимательны к тому, что происходит за спиной.", en: "Cunning and a hidden game. Pay attention to what happens behind your back." }, manifest: { uk: "Нечесність з боку інших, бажання обійти правила, потреба діяти тактовно.", ru: "Нечестность со стороны других, желание обойти правила, необходимость действовать тактично.", en: "Dishonesty from others, a temptation to bend the rules, a need to act tactfully." } },
+    { id: 57, img: 'swords-08-08', num: '', name: { uk: "Вісімка Мечів", ru: "Восьмёрка Мечей", en: "Eight of Swords" }, meaning: { uk: "Обмеження, які існують лише в голові. Вихід є, просто його поки не видно.", ru: "Ограничения, которые существуют только в голове. Выход есть, просто его пока не видно.", en: "Limits that exist only in your mind. There is a way out — it is just not visible yet." }, manifest: { uk: "Відчуття безвиході, страх змін; варто зробити перший маленький крок.", ru: "Ощущение безвыходности, страх перемен; стоит сделать первый маленький шаг.", en: "A feeling of being stuck, fear of change; take the first small step." } },
+    { id: 58, img: 'swords-09-09', num: '', name: { uk: "Дев'ятка Мечів", ru: "Девятка Мечей", en: "Nine of Swords" }, meaning: { uk: "Тривога й безсонні думки. Страх більший, ніж реальна загроза.", ru: "Тревога и бессонные мысли. Страх больше, чем реальная угроза.", en: "Anxiety and sleepless thoughts. The fear is bigger than the real threat." }, manifest: { uk: "Неспокійна ніч, накручування, хвилювання за близьких; допоможе розмова з кимось.", ru: "Беспокойная ночь, накручивание, волнение за близких; поможет разговор с кем-то.", en: "A restless night, overthinking, worry for loved ones; talking to someone will help." } },
+    { id: 59, img: 'swords-10-10', num: '', name: { uk: "Десятка Мечів", ru: "Десятка Мечей", en: "Ten of Swords" }, meaning: { uk: "Завершення важкого етапу. Найгірше позаду — далі тільки світанок.", ru: "Завершение тяжёлого этапа. Худшее позади — дальше только рассвет.", en: "The end of a hard chapter. The worst is behind you — only dawn lies ahead." }, manifest: { uk: "Кінець виснажливої ситуації, полегшення, рішення поставити крапку.", ru: "Конец изматывающей ситуации, облегчение, решение поставить точку.", en: "The end of an exhausting situation, relief, a decision to draw a line." } },
+    { id: 60, img: 'swords-11-page', num: '', name: { uk: "Паж Мечів", ru: "Паж Мечей", en: "Page of Swords" }, meaning: { uk: "Допитливість і пильність. Тримайте вуха відкритими — ви дізнаєтеся щось важливе.", ru: "Любопытство и бдительность. Держите ухо востро — вы узнаете что-то важное.", en: "Curiosity and vigilance. Keep your ears open — you will learn something important." }, manifest: { uk: "Новини, плітки, нова інформація, бажання розібратися в ситуації.", ru: "Новости, сплетни, новая информация, желание разобраться в ситуации.", en: "News, gossip, new information, a wish to get to the bottom of things." } },
+    { id: 61, img: 'swords-12-knight', num: '', name: { uk: "Лицар Мечів", ru: "Рыцарь Мечей", en: "Knight of Swords" }, meaning: { uk: "Рішучість і стрімкість. Ви йдете до мети напролом.", ru: "Решительность и стремительность. Вы идёте к цели напролом.", en: "Determination and speed. You charge straight towards your goal." }, manifest: { uk: "Різка розмова, швидкі рішення, події, що мчать уперед; не рубайте з плеча.", ru: "Резкий разговор, быстрые решения, события, которые мчатся вперёд; не рубите с плеча.", en: "A sharp conversation, quick decisions, events rushing ahead; do not act too hastily." } },
+    { id: 62, img: 'swords-13-queen', num: '', name: { uk: "Королева Мечів", ru: "Королева Мечей", en: "Queen of Swords" }, meaning: { uk: "Ясний розум, незалежність і чесність. Ви бачите ситуацію без ілюзій.", ru: "Ясный ум, независимость и честность. Вы видите ситуацию без иллюзий.", en: "A clear mind, independence and honesty. You see the situation without illusions." }, manifest: { uk: "Потреба сказати правду, поставити межі, ухвалити тверезе рішення.", ru: "Необходимость сказать правду, обозначить границы, принять трезвое решение.", en: "A need to speak the truth, set boundaries, make a sober decision." } },
+    { id: 63, img: 'swords-14-king', num: '', name: { uk: "Король Мечів", ru: "Король Мечей", en: "King of Swords" }, meaning: { uk: "Логіка, справедливість і авторитет. Рішення має бути розумним, а не емоційним.", ru: "Логика, справедливость и авторитет. Решение должно быть разумным, а не эмоциональным.", en: "Logic, fairness and authority. Decisions should be rational, not emotional." }, manifest: { uk: "Юридичні чи ділові питання, порада експерта, важлива розмова з авторитетною людиною.", ru: "Юридические или деловые вопросы, совет эксперта, важный разговор с авторитетным человеком.", en: "Legal or business matters, expert advice, an important talk with someone in authority." } },
+    { id: 64, img: 'pentacles-01-ace', num: '', name: { uk: "Туз Пентаклів", ru: "Туз Пентаклей", en: "Ace of Pentacles" }, meaning: { uk: "Нова фінансова можливість. Земля готова дати плоди — посійте зерно.", ru: "Новая финансовая возможность. Земля готова дать плоды — посейте зерно.", en: "A new financial opportunity. The ground is ready to bear fruit — plant the seed." }, manifest: { uk: "Пропозиція роботи, несподівані гроші, вдала покупка, початок вигідної справи.", ru: "Предложение работы, неожиданные деньги, удачная покупка, начало выгодного дела.", en: "A job offer, unexpected money, a good purchase, the start of a profitable venture." } },
+    { id: 65, img: 'pentacles-02-02', num: '', name: { uk: "Двійка Пентаклів", ru: "Двойка Пентаклей", en: "Two of Pentacles" }, meaning: { uk: "Баланс і гнучкість. Ви жонглюєте кількома справами одночасно.", ru: "Баланс и гибкость. Вы жонглируете несколькими делами одновременно.", en: "Balance and flexibility. You are juggling several things at once." }, manifest: { uk: "Багато задач, перерозподіл бюджету, потреба знайти рівновагу між роботою й відпочинком.", ru: "Много задач, перераспределение бюджета, необходимость найти равновесие между работой и отдыхом.", en: "Many tasks, reshuffling the budget, a need to balance work and rest." } },
+    { id: 66, img: 'pentacles-03-03', num: '', name: { uk: "Трійка Пентаклів", ru: "Тройка Пентаклей", en: "Three of Pentacles" }, meaning: { uk: "Майстерність і співпраця. Командна робота приносить результат.", ru: "Мастерство и сотрудничество. Командная работа приносит результат.", en: "Skill and cooperation. Teamwork brings results." }, manifest: { uk: "Спільний проєкт, визнання професіоналізму, корисна порада колеги.", ru: "Совместный проект, признание профессионализма, полезный совет коллеги.", en: "A joint project, recognition of your expertise, useful advice from a colleague." } },
+    { id: 67, img: 'pentacles-04-04', num: '', name: { uk: "Четвірка Пентаклів", ru: "Четвёрка Пентаклей", en: "Four of Pentacles" }, meaning: { uk: "Стабільність і бажання зберегти. Важливо не перетворити обережність на скупість.", ru: "Стабильность и желание сохранить. Важно не превратить осторожность в скупость.", en: "Stability and a wish to hold on. Make sure caution does not turn into stinginess." }, manifest: { uk: "Бажання заощадити, страх втратити, контроль над витратами.", ru: "Желание сэкономить, страх потерять, контроль над расходами.", en: "A wish to save, fear of loss, keeping a close eye on spending." } },
+    { id: 68, img: 'pentacles-05-05', num: '', name: { uk: "П'ятірка Пентаклів", ru: "Пятёрка Пентаклей", en: "Five of Pentacles" }, meaning: { uk: "Тимчасові труднощі та відчуття нестачі. Допомога ближче, ніж здається.", ru: "Временные трудности и ощущение нехватки. Помощь ближе, чем кажется.", en: "Temporary hardship and a sense of lack. Help is closer than it seems." }, manifest: { uk: "Непередбачені витрати, втома, відчуття самотності; не соромтеся попросити підтримки.", ru: "Непредвиденные расходы, усталость, ощущение одиночества; не стесняйтесь попросить поддержки.", en: "Unexpected expenses, fatigue, loneliness; do not hesitate to ask for support." } },
+    { id: 69, img: 'pentacles-06-06', num: '', name: { uk: "Шістка Пентаклів", ru: "Шестёрка Пентаклей", en: "Six of Pentacles" }, meaning: { uk: "Щедрість і обмін. Віддаючи, ви отримуєте.", ru: "Щедрость и обмен. Отдавая, вы получаете.", en: "Generosity and exchange. By giving, you receive." }, manifest: { uk: "Допомога, подарунок, повернення боргу, можливість підтримати когось.", ru: "Помощь, подарок, возвращение долга, возможность поддержать кого-то.", en: "Help, a gift, a debt repaid, a chance to support someone." } },
+    { id: 70, img: 'pentacles-07-07', num: '', name: { uk: "Сімка Пентаклів", ru: "Семёрка Пентаклей", en: "Seven of Pentacles" }, meaning: { uk: "Терпіння та очікування врожаю. Результат вже росте — дайте йому час.", ru: "Терпение и ожидание урожая. Результат уже растёт — дайте ему время.", en: "Patience and waiting for the harvest. The result is already growing — give it time." }, manifest: { uk: "Оцінка зробленого, бажання швидкого результату; варто трохи почекати.", ru: "Оценка сделанного, желание быстрого результата; стоит немного подождать.", en: "Reviewing your progress, wanting quick results; it is worth waiting a little." } },
+    { id: 71, img: 'pentacles-08-08', num: '', name: { uk: "Вісімка Пентаклів", ru: "Восьмёрка Пентаклей", en: "Eight of Pentacles" }, meaning: { uk: "Старанність і навчання ремеслу. Кожна дрібниця має значення.", ru: "Усердие и обучение ремеслу. Каждая мелочь имеет значение.", en: "Diligence and learning a craft. Every detail matters." }, manifest: { uk: "Кропітка робота, нові навички, курс або практика, що покращить ваш рівень.", ru: "Кропотливая работа, новые навыки, курс или практика, которые улучшат ваш уровень.", en: "Painstaking work, new skills, a course or practice that will raise your level." } },
+    { id: 72, img: 'pentacles-09-09', num: '', name: { uk: "Дев'ятка Пентаклів", ru: "Девятка Пентаклей", en: "Nine of Pentacles" }, meaning: { uk: "Незалежність, достаток і самодостатність. Ви заслужили на насолоду.", ru: "Независимость, достаток и самодостаточность. Вы заслужили удовольствие.", en: "Independence, abundance and self-sufficiency. You have earned some pleasure." }, manifest: { uk: "Подарунок собі, приємний вечір наодинці, гордість за власні досягнення.", ru: "Подарок себе, приятный вечер наедине, гордость за собственные достижения.", en: "A treat for yourself, a pleasant evening alone, pride in your own achievements." } },
+    { id: 73, img: 'pentacles-10-10', num: '', name: { uk: "Десятка Пентаклів", ru: "Десятка Пентаклей", en: "Ten of Pentacles" }, meaning: { uk: "Сімейний добробут і надійний фундамент. Те, що ви будуєте, служитиме роками.", ru: "Семейное благополучие и надёжный фундамент. То, что вы строите, прослужит годами.", en: "Family wellbeing and a solid foundation. What you build will last for years." }, manifest: { uk: "Сімейні справи, спадок, нерухомість, розмова про спільне майбутнє.", ru: "Семейные дела, наследство, недвижимость, разговор о совместном будущем.", en: "Family matters, an inheritance, property, a talk about a shared future." } },
+    { id: 74, img: 'pentacles-11-page', num: '', name: { uk: "Паж Пентаклів", ru: "Паж Пентаклей", en: "Page of Pentacles" }, meaning: { uk: "Нова можливість для росту. Вчіться й плануйте практично.", ru: "Новая возможность для роста. Учитесь и планируйте практично.", en: "A new opportunity for growth. Learn and plan practically." }, manifest: { uk: "Пропозиція навчання, корисна інформація про гроші, перші кроки в новій справі.", ru: "Предложение обучения, полезная информация о деньгах, первые шаги в новом деле.", en: "An offer to study, useful information about money, first steps in a new venture." } },
+    { id: 75, img: 'pentacles-12-knight', num: '', name: { uk: "Лицар Пентаклів", ru: "Рыцарь Пентаклей", en: "Knight of Pentacles" }, meaning: { uk: "Надійність і поступовість. Повільно, але впевнено до мети.", ru: "Надёжность и постепенность. Медленно, но уверенно к цели.", en: "Reliability and steady progress. Slowly but surely towards the goal." }, manifest: { uk: "Рутинні справи, які варто довести до кінця; день, коли важлива дисципліна.", ru: "Рутинные дела, которые стоит довести до конца; день, когда важна дисциплина.", en: "Routine tasks worth finishing; a day when discipline matters." } },
+    { id: 76, img: 'pentacles-13-queen', num: '', name: { uk: "Королева Пентаклів", ru: "Королева Пентаклей", en: "Queen of Pentacles" }, meaning: { uk: "Турбота, практичність і затишок. Ви створюєте добробут для себе й близьких.", ru: "Забота, практичность и уют. Вы создаёте благополучие для себя и близких.", en: "Care, practicality and comfort. You are creating wellbeing for yourself and loved ones." }, manifest: { uk: "Домашні справи, турбота про здоров'я й тіло, вдале рішення щодо бюджету.", ru: "Домашние дела, забота о здоровье и теле, удачное решение по бюджету.", en: "Household matters, caring for your body and health, a good budget decision." } },
+    { id: 77, img: 'pentacles-14-king', num: '', name: { uk: "Король Пентаклів", ru: "Король Пентаклей", en: "King of Pentacles" }, meaning: { uk: "Успіх, достаток і стабільність. Ви на вершині матеріального світу.", ru: "Успех, достаток и стабильность. Вы на вершине материального мира.", en: "Success, prosperity and stability. You are at the top of the material world." }, manifest: { uk: "Вигідна угода, фінансова підтримка, зустріч із заможною чи впливовою людиною.", ru: "Выгодная сделка, финансовая поддержка, встреча с состоятельным или влиятельным человеком.", en: "A profitable deal, financial support, meeting a wealthy or influential person." } }
+  ];
+  const T_TEXT = {
+    uk: { today: 'Ваша карта на сьогодні', tomorrow: 'Ваша карта на завтра', empty: 'Опис цієї карти скоро з’явиться.', locale: 'uk-UA' },
+    ru: { today: 'Ваша карта на сегодня', tomorrow: 'Ваша карта на завтра', empty: 'Описание этой карты скоро появится.', locale: 'ru-RU' },
+    en: { today: 'Your card for today', tomorrow: 'Your card for tomorrow', empty: 'The description of this card is coming soon.', locale: 'en-GB' }
+  };
+  const lang = () => (T_TEXT[document.documentElement.lang] ? document.documentElement.lang : 'uk');
+
+  // Before 18:00 the card is for today, from 18:00 it is for tomorrow (visitor's local time)
+  function targetDay() {
+    const d = new Date();
+    const tomorrow = d.getHours() >= 18;
+    if (tomorrow) d.setDate(d.getDate() + 1);
+    const key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    return { key, date: d, tomorrow };
+  }
+  // Saved in this browser: which cards were already drawn and the last draw
+  const T_KEY = 'gc-card-of-day';
+  function loadT() { try { return JSON.parse(localStorage.getItem(T_KEY)) || { used: [], last: null }; } catch (e) { return { used: [], last: null }; } }
+  function saveT(st) { try { localStorage.setItem(T_KEY, JSON.stringify(st)); } catch (e) {} }
+
+  const day = targetDay();
+  let tState = loadT();
+  let tCard = null;
+  const toast = document.getElementById('t-toast');
+  const tDialog = document.getElementById('tarot');
+  const stage = document.getElementById('t-stage');
+
+  function drawCard() {
+    // a card never repeats for the same visitor until the whole deck has been seen
+    let pool = TAROT.filter(c => !tState.used.includes(c.id));
+    if (!pool.length) { tState.used = []; pool = TAROT.slice(); }
+    const card = pool[Math.floor(Math.random() * pool.length)];
+    tState.used.push(card.id);
+    tState.last = { day: day.key, id: card.id };
+    saveT(tState);                                   // saved at once, so a reload cannot draw again
+    return card;
+  }
+  function fillCard() {
+    if (!tCard) return;
+    const L = lang(), t = T_TEXT[L];
+    document.getElementById('t-toast-title').textContent = day.tomorrow ? t.tomorrow : t.today;
+    document.getElementById('t-fnum').textContent = tCard.num;
+    document.getElementById('t-fname').textContent = (tCard.num ? tCard.num + ' · ' : '') + tCard.name[L];
+    const fimg = document.getElementById('t-fimg');
+    if (tCard.img) { fimg.src = 'img/tarot/' + tCard.img + '.jpg'; fimg.alt = tCard.name[L]; }
+    fimg.parentNode.classList.toggle('has-img', !!tCard.img);
+    document.getElementById('t-name').textContent = tCard.name[L];
+    document.getElementById('t-date').textContent = (day.tomorrow ? t.tomorrow : t.today) + ' · ' + day.date.toLocaleDateString(t.locale, { weekday: 'long', day: 'numeric', month: 'long' });
+    [['t-meaning', 'meaning'], ['t-manifest', 'manifest']].forEach(([id, f]) => {
+      const el = document.getElementById(id), txt = tCard[f][L];
+      el.textContent = txt || t.empty;
+      el.classList.toggle('t-empty', !txt);
+    });
+  }
+  function hideToast() { toast.classList.remove('show'); }
+  function openTarot() {
+    hideToast();
+    tCard = drawCard();
+    fillCard();
+    stage.className = 't-stage';
+    tDialog.showModal();
+    document.documentElement.classList.add('modal-open');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { stage.classList.add('drawn', 'flipped', 'revealed'); return; }
+    void stage.offsetWidth;
+    stage.classList.add('shuffle');
+    setTimeout(() => stage.classList.add('drawn'), 1450);
+    setTimeout(() => stage.classList.add('flipped'), 2250);
+    setTimeout(() => stage.classList.add('revealed'), 3100);
+  }
+  document.getElementById('t-open').addEventListener('click', openTarot);
+  document.getElementById('t-toast-x').addEventListener('click', () => {
+    hideToast();
+    try { sessionStorage.setItem('gc-toast-closed', '1'); } catch (e) {}
+  });
+  document.getElementById('t-close').addEventListener('click', () => tDialog.close());
+  tDialog.addEventListener('click', e => { if (e.target === tDialog) tDialog.close(); });
+  tDialog.addEventListener('close', () => { if (!document.querySelector('dialog[open]')) document.documentElement.classList.remove('modal-open'); });
+  document.getElementById('t-book').addEventListener('click', () => tDialog.close());
+  document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('click', () => setTimeout(() => { fillCard(); if (!tCard) setToastTitle(); }, 0)));
+  function setToastTitle() { const t = T_TEXT[lang()]; document.getElementById('t-toast-title').textContent = day.tomorrow ? t.tomorrow : t.today; }
+
+  // Show the offer only if this visitor has not drawn a card for that day yet
+  let closedThisVisit = false;
+  try { closedThisVisit = sessionStorage.getItem('gc-toast-closed') === '1'; } catch (e) {}
+  const alreadyDrawn = tState.last && tState.last.day === day.key;
+  if (!alreadyDrawn && !closedThisVisit) {
+    setTimeout(() => { setToastTitle(); toast.classList.add('show'); }, 2500);
+  }
+
+  // Footer wordmark: scale the font so the name fills the content width exactly
+  const mark = document.getElementById('wordmark');
+  function fitMark() {
+    mark.style.fontSize = '100px';
+    const ratio = mark.clientWidth / mark.firstElementChild.offsetWidth;
+    mark.style.fontSize = (100 * ratio * .995) + 'px';
+  }
+  fitMark();
+  if (document.fonts) document.fonts.ready.then(fitMark);
+  addEventListener('resize', fitMark);
+
+  // Destiny matrix sample nodes
+  const nodes = document.getElementById('nodes');
+  const pts = [[200,70,'7'],[292,108,'17'],[330,200,'14'],[292,292,'5'],[200,330,'21'],[108,292,'12'],[70,200,'3'],[108,108,'10'],[200,200,'22']];
+  nodes.innerHTML = pts.map(([x,y,n], i) =>
+    `<g class="node" style="--d:${(1.8 + i * .14).toFixed(2)}s"><circle cx="${x}" cy="${y}" r="17" fill="#121110" stroke="#b39260"/><text x="${x}" y="${y+7}" stroke="none">${n}</text></g>`
+  ).join('');
+
+  // Draw the matrix when the block scrolls into view
+  const matrixSec = document.querySelector('.matrix');
+  const matrixObs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) { matrixSec.classList.add('in'); matrixObs.disconnect(); }
+  }, { threshold: .35 });
+  matrixObs.observe(matrixSec);
+
+  // Form: sends the request to Nelya's Telegram
+  const form = document.getElementById('form');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = form.name.value.trim() && form.contact.value.trim() && document.getElementById('f-consent').checked;
+    if (!ok) { form.reportValidity(); return; }
+    sendToTelegram(form, form.querySelector('[name="format"]:checked').value);
+    document.getElementById('done').style.display = 'block';
+    form.reset();
+  });
+  // ===== Smoke: soft drifting puffs, intensity changes per section =====
+  const cv = document.getElementById('smoke');
+  const ctx = cv.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // How dense the smoke is in each section (0 = none, 1 = strongest)
+  const zones = [['.hero',1],['.about',.45],['.services',.3],['.objects',.6],['.process',.3],['.matrix',.9],['.booking',.4],['.footer',.75]]
+    .map(([sel, k]) => [document.querySelector(sel), k]).filter(z => z[0]);
+
+  // Build one smoke texture from noise (done once at load)
+  function makeSprite(seed, rgb) {
+    const S = 192, c = document.createElement('canvas'); c.width = c.height = S;
+    const g = c.getContext('2d'), img = g.createImageData(S, S);
+    const hash = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7 + seed * 74.7) * 43758.5453; return n - Math.floor(n); };
+    const noise = (x, y) => {
+      const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+      const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+      const a = hash(xi, yi), b = hash(xi + 1, yi), c2 = hash(xi, yi + 1), d = hash(xi + 1, yi + 1);
+      return a + (b - a) * u + (c2 - a) * v + (a - b - c2 + d) * u * v;
+    };
+    for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+      let f = 0, amp = .5, fr = 3 / S;
+      for (let o = 0; o < 4; o++) { f += amp * noise(x * fr, y * fr); amp *= .5; fr *= 2; }
+      const r = Math.hypot(x - S / 2, y - S / 2) / (S / 2);
+      const fall = Math.max(0, 1 - r) ** 1.6;
+      const val = Math.max(0, (f - .32) / .68);
+      const i = (y * S + x) * 4;
+      img.data[i] = rgb[0]; img.data[i + 1] = rgb[1]; img.data[i + 2] = rgb[2];
+      img.data[i + 3] = val * fall * 255;
+    }
+    g.putImageData(img, 0, 0);
+    return c;
+  }
+  const sprites = [makeSprite(1, [205,195,178]), makeSprite(7, [190,175,150]), makeSprite(13, [150,128,170])];
+
+  const puffs = Array.from({ length: 14 }, (_, i) => ({
+    x: Math.random(), y: Math.random(),
+    size: .55 + Math.random() * .7,
+    vx: (Math.random() - .5) * .00012, vy: -.00004 - Math.random() * .00006,
+    rot: Math.random() * 6.28, vr: (Math.random() - .5) * .0006,
+    a: .10 + Math.random() * .10,
+    img: sprites[i % 3]
+  }));
+
+  let W = 0, H = 0, level = 1;
+  function resize() { W = cv.width = Math.round(innerWidth / 2); H = cv.height = Math.round(innerHeight / 2); }
+  resize(); addEventListener('resize', resize);
+
+  function targetLevel() {
+    const mid = innerHeight / 2;
+    for (const [el, k] of zones) { const r = el.getBoundingClientRect(); if (r.top <= mid && r.bottom >= mid) return k; }
+    return .4;
+  }
+
+  function frame() {
+    level += (targetLevel() - level) * .03;
+    ctx.clearRect(0, 0, W, H);
+    const base = Math.max(W, H);
+    for (const p of puffs) {
+      if (!still) {
+        p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+        if (p.x < -.4) p.x = 1.4; if (p.x > 1.4) p.x = -.4; if (p.y < -.4) p.y = 1.4;
+      }
+      const s = p.size * base;
+      ctx.save();
+      ctx.globalAlpha = p.a * level;
+      ctx.translate(p.x * W, p.y * H); ctx.rotate(p.rot);
+      ctx.drawImage(p.img, -s / 2, -s / 2, s, s);
+      ctx.restore();
+    }
+    if (!still) requestAnimationFrame(frame);
+  }
+  frame();
+  if (still) addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+  // ===== Objects carousel: arrows scroll one photo at a time =====
+  const car = document.getElementById('obj-carousel');
+  const carItems = [...car.children];
+  const carPrev = document.getElementById('car-prev'), carNext = document.getElementById('car-next');
+  const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+  const carStep = () => carItems[1].offsetLeft - carItems[0].offsetLeft;
+  function carUpdate() {
+    const i = Math.round(car.scrollLeft / carStep());
+    const max = car.scrollWidth - car.clientWidth;
+    carPrev.disabled = car.scrollLeft <= 2;
+    carNext.disabled = car.scrollLeft >= max - 2;
+    document.getElementById('car-count').textContent = ROMAN[Math.min(i, carItems.length - 1)] + ' / ' + ROMAN[carItems.length - 1];
+  }
+  carPrev.addEventListener('click', () => car.scrollBy({ left: -carStep() }));
+  carNext.addEventListener('click', () => car.scrollBy({ left: carStep() }));
+  car.addEventListener('scroll', () => requestAnimationFrame(carUpdate), { passive: true });
+  addEventListener('resize', carUpdate);
+  carUpdate();
+
+  // ===== Languages: Ukrainian text lives in the HTML, Russian and English come from this dictionary =====
+  const I18N = {"Назад": ["Назад", "Previous"], "Далі": ["Далее", "Next"], "Подивитися": ["Посмотреть", "Reveal"], "Значення": ["Значение", "Meaning"], "Як може проявитися": ["Как может проявиться", "How it may show up"], "Записатися на розклад": ["Записаться на расклад", "Book a reading"], "Карта дня відкривається лише один раз на день.": ["Карта дня открывается только один раз в день.", "The card of the day opens only once a day."],"Формат: текст або голосове": ["Формат: текст или голосовое", "Format: text or voice message"], "Усі послуги": ["Все услуги", "All services"], "Згорнути": ["Свернуть", "Show less"],"Послуги": ["Услуги", "Services"], "Предметика": ["Предметы", "Objects"], "Про мене": ["Обо мне", "About"], "Запис": ["Запись", "Booking"], "Меню": ["Меню", "Menu"], "Бачити": ["Видеть", "See"], "знаки": ["знаки", "the signs"], "відкривати": ["открывать", "open"], "шляхи": ["пути", "the paths"], "Ворожіння, ритуали та предмети сили — індивідуальна практика для тих, хто шукає відповіді й захист.": ["Гадание, ритуалы и предметы силы — индивидуальная практика для тех, кто ищет ответы и защиту.", "Divination, rituals and objects of power — a personal practice for those seeking answers and protection."], "Записатися": ["Записаться", "Book a session"], "Рука тримає карту з колоди": ["Рука держит карту из колоды", "A hand holding a card from the deck"], "«Якщо дано — від цього не відмовишся, як би не хотілося жити звичайним життям.»": ["«Если дано — от этого не откажешься, как бы ни хотелось жить обычной жизнью.»", "“If it is given, you cannot refuse it, however much you want an ordinary life.”"], "Неля": ["Неля", "Nelya"], "Вітаю на моєму сайті. Мене звати Неля. Мій дар — родовий, переданий у спадок: я бачу те, що закладено в роду.": ["Приветствую на моём сайте. Меня зовут Неля. Мой дар — родовой, передан по наследству: я вижу то, что заложено в роду.", "Welcome to my website. My name is Nelya. My gift is ancestral, passed down through my family: I see what is laid down in a lineage."], "Шлях до магії почався із заперечення — ще підлітком я відмовлялася від своїх здібностей. Але дар не відпустив. Я прийшла в практику поступово, через матрицю долі та нумерологію, і з кожним навчанням ясновидіння та яснознання ставали сильнішими. Навчання не стільки давало нове, скільки підтверджувало те, що я вже знала.": ["Путь к магии начался с отрицания — ещё подростком я отказывалась от своих способностей. Но дар не отпустил. Я пришла в практику постепенно, через матрицу судьбы и нумерологию, и с каждым обучением ясновидение и яснознание становились сильнее. Обучение не столько давало новое, сколько подтверждало то, что я уже знала.", "My path to magic began with denial — as a teenager I turned away from my abilities. But the gift did not let me go. I came to practice gradually, through the destiny matrix and numerology, and with every course my clairvoyance and claircognizance grew stronger. Learning gave me less something new than confirmation of what I already knew."], "Дар": ["Дар", "Gift"], "Родовий, спадковий": ["Родовой, наследственный", "Ancestral, inherited"], "Напрями": ["Направления", "Areas"], "Ясновидіння, яснознання, нумерологія та метод «Матриця долі»": ["Ясновидение, яснознание, нумерология и метод «Матрица судьбы»", "Clairvoyance, claircognizance, numerology and the Destiny Matrix method"], "Наставники та провідники": ["Наставники и проводники", "Mentors and guides"], "Аделіна, Марель, Марія Тиха, Андрій Шелухін, Ася, Інна та ін.": ["Аделина, Марель, Мария Тихая, Андрей Шелухин, Ася, Инна и др.", "Adelina, Marel, Mariia Tykha, Andrii Shelukhin, Asia, Inna and others"], "Практика": ["Практика", "Practice"], "Постійно розвиваю та поглиблюю": ["Постоянно развиваю и углубляю", "Constantly developing and deepening"], "Чотири напрями практики. Кожна робота — індивідуальна, під ваш запит.": ["Четыре направления практики. Каждая работа — индивидуальная, под ваш запрос.", "Four areas of practice. Every piece of work is individual, shaped by your request."], "Ціни «від» уточнюються після консультації.": ["Цены «от» уточняются после консультации.", "“From” prices are confirmed after a consultation."], "Повний прайс": ["Полный прайс", "Full price list"], "Карти оракулу з фазами місяця": ["Карты оракула с фазами луны", "Oracle cards with moon phases"], "Ворожіння": ["Гадание", "Divination"], "Таро, Оракул, Бісівська колода. Відповідь текстом або голосовим.": ["Таро, Оракул, Бесовская колода. Ответ текстом или голосовым.", "Tarot, Oracle, the Devil's deck. Answer by text or voice message."], "Послуги та ціни": ["Услуги и цены", "Services and prices"], "Одне питання (так/ні)": ["Один вопрос (да/нет)", "One question (yes/no)"], "Розклад на тиждень": ["Расклад на неделю", "Weekly spread"], "Консультація онлайн": ["Консультация онлайн", "Online consultation"], "Особиста зустріч, 2 год": ["Личная встреча, 2 ч", "In-person meeting, 2 h"], "Свічка, трави та чаша для ритуалу": ["Свеча, травы и чаша для ритуала", "Candle, herbs and a ritual bowl"], "Ритуали": ["Ритуалы", "Rituals"], "Чистки, відкриття шляхів, захист і замовляння — окремо або комплексом.": ["Чистки, открытие путей, защита и заговоры — отдельно или комплексом.", "Cleansings, road opening, protection and spells — separately or as a set."], "Чистки": ["Чистки", "Cleansings"], "Замовляння": ["Заговоры", "Spells"], "Комплекси": ["Комплексы", "Sets"], "Браслет з каменів на зодіакальному колі": ["Браслет из камней на зодиакальном круге", "Gemstone bracelet on a zodiac wheel"], "Предмети сили під запит, з індивідуальним підбором.": ["Предметы силы под запрос, с индивидуальным подбором.", "Objects of power made to your request, individually chosen."], "Заговорена свічка з супроводом": ["Заговорённая свеча с сопровождением", "Charmed candle with guidance"], "Камені, каблучки, браслети": ["Камни, кольца, браслеты", "Stones, rings, bracelets"], "за запитом": ["по запросу", "on request"], "Чистка та захист прикрас": ["Чистка и защита украшений", "Jewellery cleansing and protection"], "Відведення негативу на предмет": ["Отвод негатива на предмет", "Transferring negativity onto an object"], "Колода карт віялом на зодіакальному колі": ["Колода карт веером на зодиакальном круге", "A fanned deck on a zodiac wheel"], "Діагностика здібностей": ["Диагностика способностей", "Abilities diagnostics"], "Визначення ваших природних схильностей і потенціалу": ["Определение ваших природных склонностей и потенциала", "Discovering your natural inclinations and potential"], "Визначення ваших природних схильностей і потенціалу.": ["Определение ваших природных склонностей и потенциала.", "Discovering your natural inclinations and potential."], "Золоті вигнуті цифри на чорному шовку": ["Золотые изогнутые цифры на чёрном шёлке", "Golden warped numerals on black silk"], "Матриця долі": ["Матрица судьбы", "Destiny matrix"], "Фінанси, призначення, стосунки, родові програми — за датою народження.": ["Финансы, предназначение, отношения, родовые программы — по дате рождения.", "Finances, purpose, relationships, ancestral programs — by your date of birth."], "Фінанси і призначення": ["Финансы и предназначение", "Finances and purpose"], "Енергії року": ["Энергии года", "Energies of the year"], "Повний розбір матриці": ["Полный разбор матрицы", "Full matrix reading"], "Матриця сумісності": ["Матрица совместимости", "Compatibility matrix"], "Прайс": ["Прайс", "Prices"], "Повний перелік послуг з описом. Натисніть на напрям, щоб розгорнути.": ["Полный перечень услуг с описанием. Нажмите на направление, чтобы развернуть.", "The full list of services with descriptions. Tap a section to expand it."], "Таро, Оракул, Бісівська колода · формат: текст або голосове": ["Таро, Оракул, Бесовская колода · формат: текст или голосовое", "Tarot, Oracle, the Devil's deck · format: text or voice message"], "Будь-яке одне питання (так/ні)": ["Любой один вопрос (да/нет)", "Any one question (yes/no)"], "Одне питання з розгорнутою відповіддю + кілька (так/ні)": ["Один вопрос с развёрнутым ответом + несколько (да/нет)", "One question with a detailed answer + several (yes/no)"], "Карта дня": ["Карта дня", "Card of the day"], "На що важливо звернути увагу": ["На что важно обратить внимание", "What deserves your attention"], "Гральні карти на найближчі події": ["Игральные карты на ближайшие события", "Playing cards on upcoming events"], "Консультації": ["Консультации", "Consultations"], "Консультація онлайн, 30 хв – 1 год": ["Консультация онлайн, 30 мин – 1 ч", "Online consultation, 30 min – 1 h"], "Будь-які питання з різних сфер вашого життя, рекомендації, діагностика": ["Любые вопросы из разных сфер вашей жизни, рекомендации, диагностика", "Any questions from any area of your life, recommendations, diagnostics"], "На певний термін, допомога в одній темі чи питанні": ["На определённый срок, помощь в одной теме или вопросе", "For a set period, help with one topic or question"], "Чистка + захист від негативу": ["Чистка + защита от негатива", "Cleansing + protection from negativity"], "Чистка + відкриття шляхів + захист": ["Чистка + открытие путей + защита", "Cleansing + road opening + protection"], "Чистка + наповнення грошового каналу": ["Чистка + наполнение денежного канала", "Cleansing + filling the money channel"], "Предметика під запит": ["Предметы под запрос", "Objects on request"], "Заговорена свічка під ваш запит": ["Заговорённая свеча под ваш запрос", "Charmed candle for your request"], "З супроводом: що і як вам потрібно зробити": ["С сопровождением: что и как вам нужно сделать", "With guidance on what to do and how"], "Індивідуальний підбір": ["Индивидуальный подбор", "Individually chosen"], "Чистка та захист ваших прикрас": ["Чистка и защита ваших украшений", "Cleansing and protection of your jewellery"], "Матриця долі / Нумерологія": ["Матрица судьбы / Нумерология", "Destiny matrix / Numerology"], "Фінанси і особисте призначення": ["Финансы и личное предназначение", "Finances and personal purpose"], "Матеріально-грошова карма, грошовий канал, що збільшує чи блокує потік, якості для кращого заробітку, сфери, де ви можете бути успішними": ["Материально-денежная карма, денежный канал, что увеличивает или блокирует поток, качества для лучшего заработка, сферы, где вы можете быть успешны", "Material and money karma, your money channel, what grows or blocks the flow, qualities for better earnings, fields where you can succeed"], "Призначення в житті окремо": ["Предназначение в жизни отдельно", "Life purpose separately"], "Особисте (20–40 років), соціально-родове (40–60), духовне (з 60), планетарне": ["Личное (20–40 лет), социально-родовое (40–60), духовное (с 60), планетарное", "Personal (20–40), social and ancestral (40–60), spiritual (from 60), planetary"], "Відносини і кармічний хвіст": ["Отношения и кармический хвост", "Relationships and karmic tail"], "Повне трактування каналу відносин і кармічного хвоста": ["Полная трактовка канала отношений и кармического хвоста", "A full reading of the relationship channel and karmic tail"], "Основна енергія року, енергія «уроку» чи «перешкод», енергія «завершення»": ["Основная энергия года, энергия «урока» или «препятствий», энергия «завершения»", "The main energy of the year, the energy of “lessons” or “obstacles”, the energy of “completion”"], "Зона комфорту, візитна картка особистості, кармічний хвіст, таланти, канали фінансів і відносин, основні родові програми": ["Зона комфорта, визитная карточка личности, кармический хвост, таланты, каналы финансов и отношений, основные родовые программы", "Comfort zone, personality card, karmic tail, talents, money and relationship channels, main ancestral programs"], "Родові програми (чоловічі/жіночі) повністю": ["Родовые программы (мужские/женские) полностью", "Ancestral programs (male/female) in full"], "Матриця сумісності відносин": ["Матрица совместимости отношений", "Relationship compatibility matrix"], "Кожна окремо: чоловік–жінка, мама–дитина, тато–дитина, друзі або інший запит": ["Каждая отдельно: мужчина–женщина, мама–ребёнок, папа–ребёнок, друзья или другой запрос", "Each one separately: man–woman, mother–child, father–child, friends or another request"], "Додатково до повної матриці": ["Дополнительно к полной матрице", "Add-ons to the full matrix"], "Код внутрішньої сили": ["Код внутренней силы", "Inner strength code"], "Зона талантів детально": ["Зона талантов подробно", "Talent zone in detail"], "Ваш код сексуальності": ["Ваш код сексуальности", "Your sexuality code"], "Якою ви були дитиною, якими будете батьками": ["Каким вы были ребёнком, какими будете родителями", "What kind of child you were, what kind of parent you will be"], "Вік заміжжя та народження дітей": ["Возраст замужества и рождения детей", "Age of marriage and having children"], "Глибокий розбір карми чоловічої/жіночої": ["Глубокий разбор кармы мужской/женской", "Deep reading of male/female karma"], "Хобі, бажання душі, страхи": ["Хобби, желания души, страхи", "Hobbies, soul's desires, fears"], "Фінансовий код": ["Финансовый код", "Financial code"], "Для щоденного використання: код на сейф, пароль на картку, телефон чи гаманець": ["Для ежедневного использования: код на сейф, пароль на карту, телефон или кошелёк", "For everyday use: a code for your safe, card PIN, phone or wallet"], "Предмети": ["Предметы", "Objects"], "сили": ["силы", "of power"], "Кожен предмет підбирається індивідуально — під ваш запит і вашу енергію.": ["Каждый предмет подбирается индивидуально — под ваш запрос и вашу энергию.", "Each object is chosen individually — for your request and your energy."], "Заговорені свічки з травами та кристалами": ["Заговорённые свечи с травами и кристаллами", "Charmed candles with herbs and crystals"], "Заговорені свічки": ["Заговорённые свечи", "Charmed candles"], "Аметист, раухтопаз, турмалін і лабрадорит": ["Аметист, раухтопаз, турмалин и лабрадорит", "Amethyst, smoky quartz, tourmaline and labradorite"], "Камені": ["Камни", "Stones"], "Каблучки з оніксом, місячним каменем і гранатом": ["Кольца с ониксом, лунным камнем и гранатом", "Rings with onyx, moonstone and garnet"], "Каблучки": ["Кольца", "Rings"], "Браслет з тигрового ока, яшми та лави": ["Браслет из тигрового глаза, яшмы и лавы", "Bracelet of tiger's eye, jasper and lava stone"], "Браслети": ["Браслеты", "Bracelets"], "Чистка ланцюжка над чашею з сіллю": ["Чистка цепочки над чашей с солью", "Cleansing a chain over a bowl of salt"], "Обсидіанова куля та амулет на долоні": ["Обсидиановый шар и амулет на ладони", "An obsidian sphere and amulet in a palm"], "Можна принести власну прикрасу — для чистки, захисту або як предмет, на який відводиться негатив.": ["Можно принести своё украшение — для чистки, защиты или как предмет, на который отводится негатив.", "You can bring your own jewellery — for cleansing, protection or as the object that takes on negativity."], "Підібрати предмет": ["Подобрать предмет", "Choose an object"], "Як проходить": ["Как проходит", "How the work"], "робота": ["работа", "goes"], "Від першого повідомлення до результату — спокійно й конфіденційно.": ["От первого сообщения до результата — спокойно и конфиденциально.", "From the first message to the result — calmly and confidentially."], "Заявка": ["Заявка", "Request"], "Ви залишаєте запит у формі або пишете в месенджер.": ["Вы оставляете запрос в форме или пишете в мессенджер.", "You leave a request in the form or write in a messenger."], "Знайомство": ["Знакомство", "Introduction"], "Обговорюємо ситуацію та проводимо діагностику.": ["Обсуждаем ситуацию и проводим диагностику.", "We discuss your situation and run diagnostics."], "Робота": ["Работа", "The work"], "Розклад, ритуал або підбір предмета — онлайн чи особисто.": ["Расклад, ритуал или подбор предмета — онлайн или лично.", "A reading, a ritual or choosing an object — online or in person."], "Супровід": ["Сопровождение", "Guidance"], "Рекомендації після роботи та зв'язок, якщо з'являться питання.": ["Рекомендации после работы и связь, если появятся вопросы.", "Recommendations afterwards and support if questions come up."], "IV · Нумерологія": ["IV · Нумерология", "IV · Numerology"], "Матриця": ["Матрица", "Destiny"], "долі": ["судьбы", "matrix"], "22 енергії, закладені в даті вашого народження. Фінанси й призначення, енергії року, стосунки та сумісність — щоб краще зрозуміти себе й близьких.": ["22 энергии, заложенные в дате вашего рождения. Финансы и предназначение, энергии года, отношения и совместимость — чтобы лучше понять себя и близких.", "22 energies held in your date of birth. Finances and purpose, energies of the year, relationships and compatibility — to understand yourself and your loved ones better."], "Розрахувати матрицю": ["Рассчитать матрицу", "Calculate the matrix"], "Схема матриці долі": ["Схема матрицы судьбы", "Destiny matrix diagram"], "Приклад схеми, цифри умовні": ["Пример схемы, цифры условные", "Sample diagram, numbers are illustrative"], "Запис на": ["Запись на", "Book a"], "консультацію": ["консультацию", "consultation"], "Залиште заявку — я зв'яжуся з вами протягом доби, щоб узгодити час і формат.": ["Оставьте заявку — я свяжусь с вами в течение суток, чтобы согласовать время и формат.", "Leave a request — I will contact you within a day to agree on the time and format."], "Ім'я": ["Имя", "Name"], "Ваш Telegram, Instagram або телефон": ["Ваш Telegram, Instagram или телефон", "Your Telegram, Instagram or phone"], "Послуга": ["Услуга", "Service"], "Оберіть послугу": ["Выберите услугу", "Choose a service"], "I. Ворожіння": ["I. Гадание", "I. Divination"], "Розгорнута відповідь": ["Развёрнутый ответ", "Detailed answer"], "Гральні карти": ["Игральные карты", "Playing cards"], "Особиста зустріч": ["Личная встреча", "In-person meeting"], "II. Ритуали": ["II. Ритуалы", "II. Rituals"], "Чистка": ["Чистка", "Cleansing"], "Чистка + грошовий канал": ["Чистка + денежный канал", "Cleansing + money channel"], "III. Предметика": ["III. Предметы", "III. Objects"], "Заговорена свічка": ["Заговорённая свеча", "Charmed candle"], "Камені / каблучки / браслети": ["Камни / кольца / браслеты", "Stones / rings / bracelets"], "Чистка / захист прикрас": ["Чистка / защита украшений", "Jewellery cleansing / protection"], "IV. Діагностика": ["IV. Диагностика", "IV. Diagnostics"], "IV. Матриця долі": ["IV. Матрица судьбы", "IV. Destiny matrix"], "Родові програми": ["Родовые программы", "Ancestral programs"], "Додаткові розбори": ["Дополнительные разборы", "Additional readings"], "Формат": ["Формат", "Format"], "Онлайн": ["Онлайн", "Online"], "Особисто": ["Лично", "In person"], "Бажана дата": ["Желаемая дата", "Preferred date"], "Коментар": ["Комментарий", "Comment"], "Коротко опишіть ваш запит": ["Коротко опишите ваш запрос", "Briefly describe your request"], "Погоджуюсь на обробку персональних даних": ["Соглашаюсь на обработку персональных данных", "I agree to the processing of my personal data"], "Надіслати заявку": ["Отправить заявку", "Send request"], "Дякую! Відкриваю Telegram — залишилося натиснути «Надіслати». Текст заявки вже скопійовано: якщо він не з'явився в чаті, просто вставте його.": ["Спасибо! Открываю Telegram — осталось нажать «Отправить». Текст заявки уже скопирован: если он не появился в чате, просто вставьте его.", "Thank you! Opening Telegram — just press Send. Your request text is already copied: if it doesn't appear in the chat, simply paste it."], "Закрити": ["Закрыть", "Close"], "Запис на консультацію": ["Запись на консультацию", "Book a consultation"], "Що саме вас цікавить": ["Что именно вас интересует", "What exactly are you interested in"], "Діагностика": ["Диагностика", "Diagnostics"], "Сайт": ["Сайт", "Site"], "Контакти": ["Контакты", "Contacts"], "Мова": ["Язык", "Language"], "Українська": ["Українська", "Українська"], "Русский": ["Русский", "Русский"], "Каркас сторінки · тексти й фото — заглушки": ["Каркас страницы · тексты и фото — заглушки", "Page draft · texts and photos are placeholders"]};
+  const norm = t => t.replace(/\s+/g, ' ').trim();
+  function translate(text, i) {
+    const k = norm(text);
+    if (I18N[k]) return I18N[k][i];
+    // prices: "300 ₴", "від 4 500 ₴", "600 – 2 200 ₴"
+    const m = k.match(/^(від )?([\d\s]+?)(?: – ([\d\s]+?))? ₴$/);
+    if (m) {
+      const from = m[1] ? (i ? 'from ' : 'от ') : '';
+      if (i === 0) return from + k.replace(/^від /, '');           // Russian keeps hryvnias
+      const amount = n => '$' + usd(+n.replace(/\s/g, ''));
+      return from + amount(m[2]) + (m[3] ? ' – ' + amount(m[3]) : '');
+    }
+    return null;
+  }
+  // English shows dollars: Nelya's own dollar prices where she set them, otherwise the official NBU rate (12.12.2026)
+  const USD_PRICES = { 300: 8, 500: 13, 600: 15, 1400: 35, 1500: 38, 2000: 49, 2100: 51, 2200: 53, 2400: 55, 3000: 73, 3400: 82, 3800: 92 };
+  const UAH_PER_USD = 45.25;
+  function usd(uah) { return USD_PRICES[uah] || Math.round(uah / UAH_PER_USD); }
+  // remember the original Ukrainian text of every text node and translatable attribute
+  const texts = [], attrs = [];
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: n => /SCRIPT|STYLE/.test(n.parentNode.nodeName) || !n.nodeValue.trim() ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+  });
+  while (walker.nextNode()) texts.push({ node: walker.currentNode, orig: walker.currentNode.nodeValue });
+  document.querySelectorAll('[alt],[placeholder],[aria-label],optgroup[label]').forEach(el => {
+    ['alt', 'placeholder', 'aria-label', 'label'].forEach(a => { if (el.hasAttribute(a)) attrs.push({ el, a, orig: el.getAttribute(a) }); });
+  });
+
+  function setLang(lang) {
+    const i = { ru: 0, en: 1 }[lang];
+    texts.forEach(({ node, orig }) => {
+      const t = i === undefined ? null : translate(orig, i);
+      node.nodeValue = t == null ? orig : orig.match(/^\s*/)[0] + t + orig.match(/\s*$/)[0];
+    });
+    attrs.forEach(({ el, a, orig }) => {
+      const t = i === undefined ? null : translate(orig, i);
+      el.setAttribute(a, t == null ? orig : t);
+    });
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+    try { localStorage.setItem('gc-lang', lang); } catch (e) {}
+  }
+  document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('click', () => setLang(el.dataset.lang)));
+  let saved = 'uk';
+  try { saved = localStorage.getItem('gc-lang') || 'uk'; } catch (e) {}
+  if (saved !== 'uk') setLang(saved);
+}
+</script>
+</body>
+</html>

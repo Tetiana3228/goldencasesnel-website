@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goldencasesnel-website.netlify.app/sitemap.xml

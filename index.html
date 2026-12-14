@@ -462,13 +462,13 @@ html.modal-open{overflow:hidden}
 <!-- 09 CARD OF THE DAY -->
 <style>
 /* toast that slides in from the right */
-.t-toast{position:fixed;right:20px;bottom:24px;z-index:30;width:min(360px,calc(100% - 24px));background:rgba(26,25,23,.97);border:1px solid var(--line);padding:18px 20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;box-shadow:0 24px 60px rgba(0,0,0,.55);transform:translateX(calc(100% + 40px));transition:transform .9s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.t-toast{position:fixed;right:20px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:30;width:min(360px,calc(100% - 24px));background:rgba(26,25,23,.97);border:1px solid var(--line);padding:18px 20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;box-shadow:0 24px 60px rgba(0,0,0,.55);transform:translateX(calc(100% + 40px));transition:transform .9s cubic-bezier(.2,.8,.2,1);visibility:hidden}
 .t-toast.show{transform:none;visibility:visible}
 .t-toast svg{width:52px;height:auto;display:block}
 .t-toast h4{font-family:var(--serif);font-weight:300;color:var(--gold);text-transform:uppercase;font-size:22px;line-height:1;margin:6px 0 12px}
 .t-toast .btn{padding:10px 18px}
 .t-toast .x{position:absolute;top:4px;right:4px;width:40px;height:40px;background:none;border:0;color:var(--gold);font:300 26px/1 var(--sans);cursor:pointer}
-@media(max-width:520px){.t-toast{right:12px;bottom:12px;width:min(290px,calc(100% - 24px));grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 14px}.t-toast svg{width:34px}.t-toast h4{font-size:17px;margin:3px 0 8px;padding-right:22px}.t-toast .btn{padding:8px 14px}.t-toast .x{width:36px;height:36px;font-size:22px}}
+@media(max-width:520px){.t-toast{right:12px;bottom:calc(72px + env(safe-area-inset-bottom));width:min(290px,calc(100% - 24px));grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 14px}.t-toast svg{width:34px}.t-toast h4{font-size:17px;margin:3px 0 8px;padding-right:22px}.t-toast .btn{padding:8px 14px}.t-toast .x{width:36px;height:36px;font-size:22px}}
 /* reveal dialog */
 .tarot{width:min(1000px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:0;margin:auto;border:1px solid var(--line);color:var(--text);background:radial-gradient(circle at 30% 40%,rgba(179,146,96,.16),transparent 55%),radial-gradient(circle at 80% 90%,rgba(43,33,53,.8),transparent 60%),var(--bg)}
 .tarot::backdrop{background:rgba(8,7,6,.82);backdrop-filter:blur(6px)}
